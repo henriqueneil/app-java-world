@@ -1,0 +1,1134 @@
+[
+  {
+    "code": "AF",
+    "language": "Pashto"
+  },
+  {
+    "code": "AF",
+    "language": "Dari"
+  },
+  {
+    "code": "AL",
+    "language": "Albanian"
+  },
+  {
+    "code": "DZ",
+    "language": "Arabic"
+  },
+  {
+    "code": "DZ",
+    "language": "Berber"
+  },
+  {
+    "code": "AS",
+    "language": "Samoan"
+  },
+  {
+    "code": "AS",
+    "language": "English"
+  },
+  {
+    "code": "AD",
+    "language": "Catalan"
+  },
+  {
+    "code": "AO",
+    "language": "Portuguese"
+  },
+  {
+    "code": "AI",
+    "language": "English"
+  },
+  {
+    "code": "AQ",
+    "language": ""
+  },
+  {
+    "code": "AG",
+    "language": "English"
+  },
+  {
+    "code": "AR",
+    "language": "Spanish"
+  },
+  {
+    "code": "AM",
+    "language": "Armenian"
+  },
+  {
+    "code": "AW",
+    "language": "Dutch"
+  },
+  {
+    "code": "AW",
+    "language": "Papiamento"
+  },
+  {
+    "code": "AU",
+    "language": "English"
+  },
+  {
+    "code": "AT",
+    "language": "German"
+  },
+  {
+    "code": "AZ",
+    "language": "Azerbaijani"
+  },
+  {
+    "code": "BS",
+    "language": "English"
+  },
+  {
+    "code": "BH",
+    "language": "Arabic"
+  },
+  {
+    "code": "BD",
+    "language": "Bengali"
+  },
+  {
+    "code": "BB",
+    "language": "English"
+  },
+  {
+    "code": "BY",
+    "language": "Belarusian"
+  },
+  {
+    "code": "BY",
+    "language": "Russian"
+  },
+  {
+    "code": "BE",
+    "language": "Dutch"
+  },
+  {
+    "code": "BE",
+    "language": "French"
+  },
+  {
+    "code": "BE",
+    "language": "German"
+  },
+  {
+    "code": "BZ",
+    "language": "English"
+  },
+  {
+    "code": "BJ",
+    "language": "French"
+  },
+  {
+    "code": "BM",
+    "language": "English"
+  },
+  {
+    "code": "BT",
+    "language": "Dzongkha"
+  },
+  {
+    "code": "BO",
+    "language": "Spanish"
+  },
+  {
+    "code": "BO",
+    "language": "Quechua"
+  },
+  {
+    "code": "BO",
+    "language": "Aymara"
+  },
+  {
+    "code": "BA",
+    "language": "Bosnian"
+  },
+  {
+    "code": "BA",
+    "language": "Croatian"
+  },
+  {
+    "code": "BA",
+    "language": "Serbian"
+  },
+  {
+    "code": "BW",
+    "language": "English"
+  },
+  {
+    "code": "BW",
+    "language": "Tswana"
+  },
+  {
+    "code": "BR",
+    "language": "Portuguese"
+  },
+  {
+    "code": "BN",
+    "language": "Malay"
+  },
+  {
+    "code": "BG",
+    "language": "Bulgarian"
+  },
+  {
+    "code": "BF",
+    "language": "French"
+  },
+  {
+    "code": "BI",
+    "language": "Kirundi"
+  },
+  {
+    "code": "BI",
+    "language": "French"
+  },
+  {
+    "code": "CV",
+    "language": "Portuguese"
+  },
+  {
+    "code": "KH",
+    "language": "Khmer"
+  },
+  {
+    "code": "CM",
+    "language": "English"
+  },
+  {
+    "code": "CM",
+    "language": "French"
+  },
+  {
+    "code": "CA",
+    "language": "English"
+  },
+  {
+    "code": "CA",
+    "language": "French"
+  },
+  {
+    "code": "KY",
+    "language": "English"
+  },
+  {
+    "code": "CF",
+    "language": "French"
+  },
+  {
+    "code": "CF",
+    "language": "Sango"
+  },
+  {
+    "code": "TD",
+    "language": "French"
+  },
+  {
+    "code": "TD",
+    "language": "Arabic"
+  },
+  {
+    "code": "CL",
+    "language": "Spanish"
+  },
+  {
+    "code": "CN",
+    "language": "Chinese"
+  },
+  {
+    "code": "CO",
+    "language": "Spanish"
+  },
+  {
+    "code": "KM",
+    "language": "Arabic"
+  },
+  {
+    "code": "KM",
+    "language": "French"
+  },
+  {
+    "code": "CG",
+    "language": "French"
+  },
+  {
+    "code": "CD",
+    "language": "French"
+  },
+  {
+    "code": "CR",
+    "language": "Spanish"
+  },
+  {
+    "code": "HR",
+    "language": "Croatian"
+  },
+  {
+    "code": "CU",
+    "language": "Spanish"
+  },
+  {
+    "code": "CY",
+    "language": "Greek"
+  },
+  {
+    "code": "CY",
+    "language": "Turkish"
+  },
+  {
+    "code": "CZ",
+    "language": "Czech"
+  },
+  {
+    "code": "DK",
+    "language": "Danish"
+  },
+  {
+    "code": "DJ",
+    "language": "French"
+  },
+  {
+    "code": "DJ",
+    "language": "Arabic"
+  },
+  {
+    "code": "DM",
+    "language": "English"
+  },
+  {
+    "code": "DO",
+    "language": "Spanish"
+  },
+  {
+    "code": "EC",
+    "language": "Spanish"
+  },
+  {
+    "code": "EG",
+    "language": "Arabic"
+  },
+  {
+    "code": "SV",
+    "language": "Spanish"
+  },
+  {
+    "code": "GQ",
+    "language": "Spanish"
+  },
+  {
+    "code": "GQ",
+    "language": "French"
+  },
+  {
+    "code": "GQ",
+    "language": "Portuguese"
+  },
+  {
+    "code": "ER",
+    "language": "Tigrinya"
+  },
+  {
+    "code": "ER",
+    "language": "Arabic"
+  },
+  {
+    "code": "ER",
+    "language": "English"
+  },
+  {
+    "code": "EE",
+    "language": "Estonian"
+  },
+  {
+    "code": "SZ",
+    "language": "Swati"
+  },
+  {
+    "code": "SZ",
+    "language": "English"
+  },
+  {
+    "code": "ET",
+    "language": "Amharic"
+  },
+  {
+    "code": "FJ",
+    "language": "English"
+  },
+  {
+    "code": "FJ",
+    "language": "Fijian"
+  },
+  {
+    "code": "FJ",
+    "language": "Hindi"
+  },
+  {
+    "code": "FI",
+    "language": "Finnish"
+  },
+  {
+    "code": "FI",
+    "language": "Swedish"
+  },
+  {
+    "code": "FR",
+    "language": "French"
+  },
+  {
+    "code": "GA",
+    "language": "French"
+  },
+  {
+    "code": "GM",
+    "language": "English"
+  },
+  {
+    "code": "GE",
+    "language": "Georgian"
+  },
+  {
+    "code": "DE",
+    "language": "German"
+  },
+  {
+    "code": "GH",
+    "language": "English"
+  },
+  {
+    "code": "GR",
+    "language": "Greek"
+  },
+  {
+    "code": "GD",
+    "language": "English"
+  },
+  {
+    "code": "GT",
+    "language": "Spanish"
+  },
+  {
+    "code": "GN",
+    "language": "French"
+  },
+  {
+    "code": "GW",
+    "language": "Portuguese"
+  },
+  {
+    "code": "GY",
+    "language": "English"
+  },
+  {
+    "code": "HT",
+    "language": "French"
+  },
+  {
+    "code": "HT",
+    "language": "Haitian Creole"
+  },
+  {
+    "code": "HN",
+    "language": "Spanish"
+  },
+  {
+    "code": "HU",
+    "language": "Hungarian"
+  },
+  {
+    "code": "IS",
+    "language": "Icelandic"
+  },
+  {
+    "code": "IN",
+    "language": "Hindi"
+  },
+  {
+    "code": "IN",
+    "language": "English"
+  },
+  {
+    "code": "ID",
+    "language": "Indonesian"
+  },
+  {
+    "code": "IR",
+    "language": "Persian"
+  },
+  {
+    "code": "IQ",
+    "language": "Arabic"
+  },
+  {
+    "code": "IQ",
+    "language": "Kurdish"
+  },
+  {
+    "code": "IE",
+    "language": "Irish"
+  },
+  {
+    "code": "IE",
+    "language": "English"
+  },
+  {
+    "code": "IL",
+    "language": "Hebrew"
+  },
+  {
+    "code": "IL",
+    "language": "Arabic"
+  },
+  {
+    "code": "IT",
+    "language": "Italian"
+  },
+  {
+    "code": "JM",
+    "language": "English"
+  },
+  {
+    "code": "JP",
+    "language": "Japanese"
+  },
+  {
+    "code": "JO",
+    "language": "Arabic"
+  },
+  {
+    "code": "KZ",
+    "language": "Kazakh"
+  },
+  {
+    "code": "KZ",
+    "language": "Russian"
+  },
+  {
+    "code": "KE",
+    "language": "Swahili"
+  },
+  {
+    "code": "KE",
+    "language": "English"
+  },
+  {
+    "code": "KI",
+    "language": "English"
+  },
+  {
+    "code": "KI",
+    "language": "Gilbertese"
+  },
+  {
+    "code": "KP",
+    "language": "Korean"
+  },
+  {
+    "code": "KR",
+    "language": "Korean"
+  },
+  {
+    "code": "KW",
+    "language": "Arabic"
+  },
+  {
+    "code": "KG",
+    "language": "Kyrgyz"
+  },
+  {
+    "code": "KG",
+    "language": "Russian"
+  },
+  {
+    "code": "LA",
+    "language": "Lao"
+  },
+  {
+    "code": "LV",
+    "language": "Latvian"
+  },
+  {
+    "code": "LB",
+    "language": "Arabic"
+  },
+  {
+    "code": "LB",
+    "language": "French"
+  },
+  {
+    "code": "LS",
+    "language": "English"
+  },
+  {
+    "code": "LS",
+    "language": "Sesotho"
+  },
+  {
+    "code": "LR",
+    "language": "English"
+  },
+  {
+    "code": "LY",
+    "language": "Arabic"
+  },
+  {
+    "code": "LI",
+    "language": "German"
+  },
+  {
+    "code": "LT",
+    "language": "Lithuanian"
+  },
+  {
+    "code": "LU",
+    "language": "Luxembourgish"
+  },
+  {
+    "code": "LU",
+    "language": "French"
+  },
+  {
+    "code": "LU",
+    "language": "German"
+  },
+  {
+    "code": "MG",
+    "language": "Malagasy"
+  },
+  {
+    "code": "MG",
+    "language": "French"
+  },
+  {
+    "code": "MW",
+    "language": "English"
+  },
+  {
+    "code": "MW",
+    "language": "Chichewa"
+  },
+  {
+    "code": "MY",
+    "language": "Malay"
+  },
+  {
+    "code": "MV",
+    "language": "Dhivehi"
+  },
+  {
+    "code": "ML",
+    "language": "French"
+  },
+  {
+    "code": "MT",
+    "language": "Maltese"
+  },
+  {
+    "code": "MT",
+    "language": "English"
+  },
+  {
+    "code": "MH",
+    "language": "Marshallese"
+  },
+  {
+    "code": "MH",
+    "language": "English"
+  },
+  {
+    "code": "MR",
+    "language": "Arabic"
+  },
+  {
+    "code": "MU",
+    "language": "English"
+  },
+  {
+    "code": "MX",
+    "language": "Spanish"
+  },
+  {
+    "code": "FM",
+    "language": "English"
+  },
+  {
+    "code": "MD",
+    "language": "Romanian"
+  },
+  {
+    "code": "MC",
+    "language": "French"
+  },
+  {
+    "code": "MN",
+    "language": "Mongolian"
+  },
+  {
+    "code": "ME",
+    "language": "Montenegrin"
+  },
+  {
+    "code": "MA",
+    "language": "Arabic"
+  },
+  {
+    "code": "MA",
+    "language": "Berber"
+  },
+  {
+    "code": "MZ",
+    "language": "Portuguese"
+  },
+  {
+    "code": "MM",
+    "language": "Burmese"
+  },
+  {
+    "code": "NA",
+    "language": "English"
+  },
+  {
+    "code": "NR",
+    "language": "Nauruan"
+  },
+  {
+    "code": "NR",
+    "language": "English"
+  },
+  {
+    "code": "NP",
+    "language": "Nepali"
+  },
+  {
+    "code": "NL",
+    "language": "Dutch"
+  },
+  {
+    "code": "NZ",
+    "language": "English"
+  },
+  {
+    "code": "NZ",
+    "language": "Maori"
+  },
+  {
+    "code": "NI",
+    "language": "Spanish"
+  },
+  {
+    "code": "NE",
+    "language": "French"
+  },
+  {
+    "code": "NG",
+    "language": "English"
+  },
+  {
+    "code": "NO",
+    "language": "Norwegian"
+  },
+  {
+    "code": "OM",
+    "language": "Arabic"
+  },
+  {
+    "code": "PK",
+    "language": "Urdu"
+  },
+  {
+    "code": "PK",
+    "language": "English"
+  },
+  {
+    "code": "PW",
+    "language": "Palauan"
+  },
+  {
+    "code": "PW",
+    "language": "English"
+  },
+  {
+    "code": "PA",
+    "language": "Spanish"
+  },
+  {
+    "code": "PG",
+    "language": "English"
+  },
+  {
+    "code": "PG",
+    "language": "Hiri Motu"
+  },
+  {
+    "code": "PG",
+    "language": "Tok Pisin"
+  },
+  {
+    "code": "PY",
+    "language": "Spanish"
+  },
+  {
+    "code": "PY",
+    "language": "Guarani"
+  },
+  {
+    "code": "PE",
+    "language": "Spanish"
+  },
+  {
+    "code": "PH",
+    "language": "Filipino"
+  },
+  {
+    "code": "PH",
+    "language": "English"
+  },
+  {
+    "code": "PL",
+    "language": "Polish"
+  },
+  {
+    "code": "PT",
+    "language": "Portuguese"
+  },
+  {
+    "code": "QA",
+    "language": "Arabic"
+  },
+  {
+    "code": "RO",
+    "language": "Romanian"
+  },
+  {
+    "code": "RU",
+    "language": "Russian"
+  },
+  {
+    "code": "RW",
+    "language": "Kinyarwanda"
+  },
+  {
+    "code": "RW",
+    "language": "French"
+  },
+  {
+    "code": "RW",
+    "language": "English"
+  },
+  {
+    "code": "KN",
+    "language": "English"
+  },
+  {
+    "code": "LC",
+    "language": "English"
+  },
+  {
+    "code": "VC",
+    "language": "English"
+  },
+  {
+    "code": "WS",
+    "language": "Samoan"
+  },
+  {
+    "code": "WS",
+    "language": "English"
+  },
+  {
+    "code": "SM",
+    "language": "Italian"
+  },
+  {
+    "code": "ST",
+    "language": "Portuguese"
+  },
+  {
+    "code": "SA",
+    "language": "Arabic"
+  },
+  {
+    "code": "SN",
+    "language": "French"
+  },
+  {
+    "code": "RS",
+    "language": "Serbian"
+  },
+  {
+    "code": "SC",
+    "language": "French"
+  },
+  {
+    "code": "SC",
+    "language": "English"
+  },
+  {
+    "code": "SC",
+    "language": "Seychellois Creole"
+  },
+  {
+    "code": "SL",
+    "language": "English"
+  },
+  {
+    "code": "SG",
+    "language": "English"
+  },
+  {
+    "code": "SG",
+    "language": "Malay"
+  },
+  {
+    "code": "SG",
+    "language": "Mandarin"
+  },
+  {
+    "code": "SG",
+    "language": "Tamil"
+  },
+  {
+    "code": "SK",
+    "language": "Slovak"
+  },
+  {
+    "code": "SI",
+    "language": "Slovene"
+  },
+  {
+    "code": "SB",
+    "language": "English"
+  },
+  {
+    "code": "SO",
+    "language": "Somali"
+  },
+  {
+    "code": "SO",
+    "language": "Arabic"
+  },
+  {
+    "code": "ZA",
+    "language": "Afrikaans"
+  },
+  {
+    "code": "ZA",
+    "language": "English"
+  },
+  {
+    "code": "ZA",
+    "language": "Zulu"
+  },
+  {
+    "code": "ZA",
+    "language": "Xhosa"
+  },
+  {
+    "code": "ZA",
+    "language": "Southern Sotho"
+  },
+  {
+    "code": "ZA",
+    "language": "Tswana"
+  },
+  {
+    "code": "ZA",
+    "language": "Northern Sotho"
+  },
+  {
+    "code": "ZA",
+    "language": "Tsonga"
+  },
+  {
+    "code": "ZA",
+    "language": "Swati"
+  },
+  {
+    "code": "ZA",
+    "language": "Venda"
+  },
+  {
+    "code": "ZA",
+    "language": "Ndebele"
+  },
+  {
+    "code": "SS",
+    "language": "English"
+  },
+  {
+    "code": "ES",
+    "language": "Spanish"
+  },
+  {
+    "code": "LK",
+    "language": "Sinhala"
+  },
+  {
+    "code": "LK",
+    "language": "Tamil"
+  },
+  {
+    "code": "SD",
+    "language": "Arabic"
+  },
+  {
+    "code": "SD",
+    "language": "English"
+  },
+  {
+    "code": "SR",
+    "language": "Dutch"
+  },
+  {
+    "code": "SE",
+    "language": "Swedish"
+  },
+  {
+    "code": "CH",
+    "language": "German"
+  },
+  {
+    "code": "CH",
+    "language": "French"
+  },
+  {
+    "code": "CH",
+    "language": "Italian"
+  },
+  {
+    "code": "CH",
+    "language": "Romansh"
+  },
+  {
+    "code": "SY",
+    "language": "Arabic"
+  },
+  {
+    "code": "TW",
+    "language": "Mandarin"
+  },
+  {
+    "code": "TJ",
+    "language": "Tajik"
+  },
+  {
+    "code": "TZ",
+    "language": "Swahili"
+  },
+  {
+    "code": "TZ",
+    "language": "English"
+  },
+  {
+    "code": "TH",
+    "language": "Thai"
+  },
+  {
+    "code": "TL",
+    "language": "Portuguese"
+  },
+  {
+    "code": "TL",
+    "language": "Tetum"
+  },
+  {
+    "code": "TG",
+    "language": "French"
+  },
+  {
+    "code": "TO",
+    "language": "Tongan"
+  },
+  {
+    "code": "TT",
+    "language": "English"
+  },
+  {
+    "code": "TN",
+    "language": "Arabic"
+  },
+  {
+    "code": "TR",
+    "language": "Turkish"
+  },
+  {
+    "code": "TM",
+    "language": "Turkmen"
+  },
+  {
+    "code": "TV",
+    "language": "Tuvaluan"
+  },
+  {
+    "code": "TV",
+    "language": "English"
+  },
+  {
+    "code": "UG",
+    "language": "English"
+  },
+  {
+    "code": "UG",
+    "language": "Swahili"
+  },
+  {
+    "code": "UA",
+    "language": "Ukrainian"
+  },
+  {
+    "code": "AE",
+    "language": "Arabic"
+  },
+  {
+    "code": "GB",
+    "language": "English"
+  },
+  {
+    "code": "US",
+    "language": "English"
+  },
+  {
+    "code": "UY",
+    "language": "Spanish"
+  },
+  {
+    "code": "UZ",
+    "language": "Uzbek"
+  },
+  {
+    "code": "VU",
+    "language": "Bislama"
+  },
+  {
+    "code": "VU",
+    "language": "English"
+  },
+  {
+    "code": "VE",
+    "language": "Spanish"
+  },
+  {
+    "code": "VN",
+    "language": "Vietnamese"
+  },
+  {
+    "code": "YE",
+    "language": "Arabic"
+  },
+  {
+    "code": "ZM",
+    "language": "English"
+  },
+  {
+    "code": "ZW",
+    "language": "English"
+  },
+  {
+    "code": "ZW",
+    "language": "Shona"
+  },
+  {
+    "code": "ZW",
+    "language": "Sindebele"
+  }
+]

@@ -1,0 +1,2067 @@
+[
+  {
+    "code": "BR",
+    "name": "Acre",
+    "stateCode": "AC",
+    "foundationDate": "1962-06-15",
+    "population": 894470
+  },
+  {
+    "code": "BR",
+    "name": "Alagoas",
+    "stateCode": "AL",
+    "foundationDate": "1817-09-16",
+    "population": 3351543
+  },
+  {
+    "code": "BR",
+    "name": "Amapá",
+    "stateCode": "AP",
+    "foundationDate": "1943-09-13",
+    "population": 861773
+  },
+  {
+    "code": "BR",
+    "name": "Amazonas",
+    "stateCode": "AM",
+    "foundationDate": "1850-09-05",
+    "population": 4207714
+  },
+  {
+    "code": "BR",
+    "name": "Bahia",
+    "stateCode": "BA",
+    "foundationDate": "1823-07-02",
+    "population": 14930634
+  },
+  {
+    "code": "BR",
+    "name": "Ceará",
+    "stateCode": "CE",
+    "foundationDate": "1799-01-17",
+    "population": 9187103
+  },
+  {
+    "code": "BR",
+    "name": "Distrito Federal",
+    "stateCode": "DF",
+    "foundationDate": "1960-04-21",
+    "population": 3094325
+  },
+  {
+    "code": "BR",
+    "name": "Espírito Santo",
+    "stateCode": "ES",
+    "foundationDate": "1889-11-15",
+    "population": 4064052
+  },
+  {
+    "code": "BR",
+    "name": "Goiás",
+    "stateCode": "GO",
+    "foundationDate": "1889-11-15",
+    "population": 7113540
+  },
+  {
+    "code": "BR",
+    "name": "Maranhão",
+    "stateCode": "MA",
+    "foundationDate": "1823-07-28",
+    "population": 7153262
+  },
+  {
+    "code": "BR",
+    "name": "Mato Grosso",
+    "stateCode": "MT",
+    "foundationDate": "1889-11-15",
+    "population": 3567234
+  },
+  {
+    "code": "BR",
+    "name": "Mato Grosso do Sul",
+    "stateCode": "MS",
+    "foundationDate": "1977-10-11",
+    "population": 2809394
+  },
+  {
+    "code": "BR",
+    "name": "Minas Gerais",
+    "stateCode": "MG",
+    "foundationDate": "1720-02-02",
+    "population": 21411923
+  },
+  {
+    "code": "BR",
+    "name": "Pará",
+    "stateCode": "PA",
+    "foundationDate": "1772-08-15",
+    "population": 8690745
+  },
+  {
+    "code": "BR",
+    "name": "Paraíba",
+    "stateCode": "PB",
+    "foundationDate": "1585-08-05",
+    "population": 4039277
+  },
+  {
+    "code": "BR",
+    "name": "Paraná",
+    "stateCode": "PR",
+    "foundationDate": "1853-12-19",
+    "population": 11516840
+  },
+  {
+    "code": "BR",
+    "name": "Pernambuco",
+    "stateCode": "PE",
+    "foundationDate": "1817-03-06",
+    "population": 9674793
+  },
+  {
+    "code": "BR",
+    "name": "Piauí",
+    "stateCode": "PI",
+    "foundationDate": "1823-03-24",
+    "population": 3281480
+  },
+  {
+    "code": "BR",
+    "name": "Rio de Janeiro",
+    "stateCode": "RJ",
+    "foundationDate": "1565-03-01",
+    "population": 17366189
+  },
+  {
+    "code": "BR",
+    "name": "Rio Grande do Norte",
+    "stateCode": "RN",
+    "foundationDate": "1889-11-15",
+    "population": 3534165
+  },
+  {
+    "code": "BR",
+    "name": "Rio Grande do Sul",
+    "stateCode": "RS",
+    "foundationDate": "1807-02-11",
+    "population": 11422973
+  },
+  {
+    "code": "BR",
+    "name": "Rondônia",
+    "stateCode": "RO",
+    "foundationDate": "1943-09-13",
+    "population": 1796460
+  },
+  {
+    "code": "BR",
+    "name": "Roraima",
+    "stateCode": "RR",
+    "foundationDate": "1943-09-13",
+    "population": 652713
+  },
+  {
+    "code": "BR",
+    "name": "Santa Catarina",
+    "stateCode": "SC",
+    "foundationDate": "1738-08-11",
+    "population": 7338473
+  },
+  {
+    "code": "BR",
+    "name": "São Paulo",
+    "stateCode": "SP",
+    "foundationDate": "1822-09-07",
+    "population": 46289333
+  },
+  {
+    "code": "BR",
+    "name": "Sergipe",
+    "stateCode": "SE",
+    "foundationDate": "1820-07-08",
+    "population": 2338474
+  },
+  {
+    "code": "BR",
+    "name": "Tocantins",
+    "stateCode": "TO",
+    "foundationDate": "1988-10-05",
+    "population": 1590248
+  },
+  {
+    "code": "US",
+    "name": "Alabama",
+    "stateCode": "AL",
+    "foundationDate": "1819-12-14",
+    "population": 5024279
+  },
+  {
+    "code": "US",
+    "name": "California",
+    "stateCode": "CA",
+    "foundationDate": "1850-09-09",
+    "population": 39538223
+  },
+  {
+    "code": "US",
+    "name": "Colorado",
+    "stateCode": "CO",
+    "foundationDate": "1876-08-01",
+    "population": 5773714
+  },
+  {
+    "code": "US",
+    "name": "Connecticut",
+    "stateCode": "CT",
+    "foundationDate": "1788-01-09",
+    "population": 3605944
+  },
+  {
+    "code": "US",
+    "name": "Delaware",
+    "stateCode": "DE",
+    "foundationDate": "1787-12-07",
+    "population": 989948
+  },
+  {
+    "code": "US",
+    "name": "Florida",
+    "stateCode": "FL",
+    "foundationDate": "1845-03-03",
+    "population": 21538187
+  },
+  {
+    "code": "US",
+    "name": "Georgia",
+    "stateCode": "GA",
+    "foundationDate": "1788-01-02",
+    "population": 10711908
+  },
+  {
+    "code": "US",
+    "name": "Hawaii",
+    "stateCode": "HI",
+    "foundationDate": "1959-08-21",
+    "population": 1455271
+  },
+  {
+    "code": "US",
+    "name": "Idaho",
+    "stateCode": "ID",
+    "foundationDate": "1890-07-03",
+    "population": 1839106
+  },
+  {
+    "code": "US",
+    "name": "Illinois",
+    "stateCode": "IL",
+    "foundationDate": "1818-12-03",
+    "population": 12812508
+  },
+  {
+    "code": "US",
+    "name": "Indiana",
+    "stateCode": "IN",
+    "foundationDate": "1816-12-11",
+    "population": 6785528
+  },
+  {
+    "code": "US",
+    "name": "Iowa",
+    "stateCode": "IA",
+    "foundationDate": "1846-12-28",
+    "population": 3190369
+  },
+  {
+    "code": "US",
+    "name": "Kansas",
+    "stateCode": "KS",
+    "foundationDate": "1861-01-29",
+    "population": 2937880
+  },
+  {
+    "code": "US",
+    "name": "Kentucky",
+    "stateCode": "KY",
+    "foundationDate": "1792-06-01",
+    "population": 4505836
+  },
+  {
+    "code": "US",
+    "name": "Louisiana",
+    "stateCode": "LA",
+    "foundationDate": "1812-04-30",
+    "population": 4657757
+  },
+  {
+    "code": "US",
+    "name": "Maine",
+    "stateCode": "ME",
+    "foundationDate": "1820-03-15",
+    "population": 1362359
+  },
+  {
+    "code": "US",
+    "name": "Maryland",
+    "stateCode": "MD",
+    "foundationDate": "1788-04-28",
+    "population": 6177224
+  },
+  {
+    "code": "US",
+    "name": "Massachusetts",
+    "stateCode": "MA",
+    "foundationDate": "1788-02-06",
+    "population": 7029917
+  },
+  {
+    "code": "US",
+    "name": "Michigan",
+    "stateCode": "MI",
+    "foundationDate": "1837-01-26",
+    "population": 10077331
+  },
+  {
+    "code": "US",
+    "name": "Minnesota",
+    "stateCode": "MN",
+    "foundationDate": "1858-05-11",
+    "population": 5706494
+  },
+  {
+    "code": "US",
+    "name": "Mississippi",
+    "stateCode": "MS",
+    "foundationDate": "1817-12-10",
+    "population": 2961279
+  },
+  {
+    "code": "US",
+    "name": "Missouri",
+    "stateCode": "MO",
+    "foundationDate": "1821-08-10",
+    "population": 6154913
+  },
+  {
+    "code": "US",
+    "name": "Montana",
+    "stateCode": "MT",
+    "foundationDate": "1889-11-08",
+    "population": 1084225
+  },
+  {
+    "code": "US",
+    "name": "Nebraska",
+    "stateCode": "NE",
+    "foundationDate": "1867-03-01",
+    "population": 1961504
+  },
+  {
+    "code": "US",
+    "name": "Nevada",
+    "stateCode": "NV",
+    "foundationDate": "1864-10-31",
+    "population": 3104614
+  },
+  {
+    "code": "US",
+    "name": "New Hampshire",
+    "stateCode": "NH",
+    "foundationDate": "1788-06-21",
+    "population": 1377529
+  },
+  {
+    "code": "US",
+    "name": "New Jersey",
+    "stateCode": "NJ",
+    "foundationDate": "1787-12-18",
+    "population": 9288994
+  },
+  {
+    "code": "US",
+    "name": "New Mexico",
+    "stateCode": "NM",
+    "foundationDate": "1912-01-06",
+    "population": 2117522
+  },
+  {
+    "code": "US",
+    "name": "New York",
+    "stateCode": "NY",
+    "foundationDate": "1788-07-26",
+    "population": 20201249
+  },
+  {
+    "code": "US",
+    "name": "North Carolina",
+    "stateCode": "NC",
+    "foundationDate": "1789-11-21",
+    "population": 10439388
+  },
+  {
+    "code": "US",
+    "name": "North Dakota",
+    "stateCode": "ND",
+    "foundationDate": "1889-11-02",
+    "population": 779094
+  },
+  {
+    "code": "US",
+    "name": "Ohio",
+    "stateCode": "OH",
+    "foundationDate": "1803-03-01",
+    "population": 11799448
+  },
+  {
+    "code": "US",
+    "name": "Oklahoma",
+    "stateCode": "OK",
+    "foundationDate": "1907-11-16",
+    "population": 3959353
+  },
+  {
+    "code": "US",
+    "name": "Oregon",
+    "stateCode": "OR",
+    "foundationDate": "1859-02-14",
+    "population": 4237256
+  },
+  {
+    "code": "US",
+    "name": "Pennsylvania",
+    "stateCode": "PA",
+    "foundationDate": "1787-12-12",
+    "population": 13002700
+  },
+  {
+    "code": "US",
+    "name": "Rhode Island",
+    "stateCode": "RI",
+    "foundationDate": "1790-05-29",
+    "population": 1097379
+  },
+  {
+    "code": "US",
+    "name": "South Carolina",
+    "stateCode": "SC",
+    "foundationDate": "1788-05-23",
+    "population": 5118425
+  },
+  {
+    "code": "US",
+    "name": "South Dakota",
+    "stateCode": "SD",
+    "foundationDate": "1889-11-02",
+    "population": 886667
+  },
+  {
+    "code": "US",
+    "name": "Tennessee",
+    "stateCode": "TN",
+    "foundationDate": "1796-06-01",
+    "population": 6910840
+  },
+  {
+    "code": "US",
+    "name": "Texas",
+    "stateCode": "TX",
+    "foundationDate": "1845-12-29",
+    "population": 29145505
+  },
+  {
+    "code": "US",
+    "name": "Utah",
+    "stateCode": "UT",
+    "foundationDate": "1896-01-04",
+    "population": 3271616
+  },
+  {
+    "code": "US",
+    "name": "Vermont",
+    "stateCode": "VT",
+    "foundationDate": "1791-03-04",
+    "population": 643077
+  },
+  {
+    "code": "US",
+    "name": "Virginia",
+    "stateCode": "VA",
+    "foundationDate": "1788-06-25",
+    "population": 8631393
+  },
+  {
+    "code": "US",
+    "name": "Washington",
+    "stateCode": "WA",
+    "foundationDate": "1889-11-11",
+    "population": 7693612
+  },
+  {
+    "code": "US",
+    "name": "West Virginia",
+    "stateCode": "WV",
+    "foundationDate": "1863-06-20",
+    "population": 1793716
+  },
+  {
+    "code": "US",
+    "name": "Wisconsin",
+    "stateCode": "WI",
+    "foundationDate": "1848-05-29",
+    "population": 5893718
+  },
+  {
+    "code": "US",
+    "name": "Wyoming",
+    "stateCode": "WY",
+    "foundationDate": "1890-07-10",
+    "population": 576851
+  },
+  {
+    "code": "AU",
+    "name": "New South Wales",
+    "stateCode": "NSW",
+    "foundationDate": "1788-01-26",
+    "population": 8166369
+  },
+  {
+    "code": "AU",
+    "name": "Victoria",
+    "stateCode": "VIC",
+    "foundationDate": "1851-07-01",
+    "population": 6680648
+  },
+  {
+    "code": "AU",
+    "name": "Queensland",
+    "stateCode": "QLD",
+    "foundationDate": "1859-12-10",
+    "population": 5184847
+  },
+  {
+    "code": "AU",
+    "name": "Western Australia",
+    "stateCode": "WA",
+    "foundationDate": "1829-06-01",
+    "population": 2668981
+  },
+  {
+    "code": "AU",
+    "name": "South Australia",
+    "stateCode": "SA",
+    "foundationDate": "1836-12-28",
+    "population": 1770591
+  },
+  {
+    "code": "AU",
+    "name": "Tasmania",
+    "stateCode": "TAS",
+    "foundationDate": "1825-12-03",
+    "population": 541100
+  },
+  {
+    "code": "AU",
+    "name": "Australian Capital Territory",
+    "stateCode": "ACT",
+    "foundationDate": "1911-01-01",
+    "population": 431215
+  },
+  {
+    "code": "AU",
+    "name": "Northern Territory",
+    "stateCode": "NT",
+    "foundationDate": "1911-01-01",
+    "population": 246500
+  },
+  {
+    "code": "NZ",
+    "name": "Auckland",
+    "stateCode": "AUK",
+    "foundationDate": "1840-09-18",
+    "population": 1657000
+  },
+  {
+    "code": "NZ",
+    "name": "Wellington",
+    "stateCode": "WGN",
+    "foundationDate": "1840-09-20",
+    "population": 215100
+  },
+  {
+    "code": "NZ",
+    "name": "Canterbury",
+    "stateCode": "CAN",
+    "foundationDate": "1853-12-17",
+    "population": 645900
+  },
+  {
+    "code": "NZ",
+    "name": "Waikato",
+    "stateCode": "WKO",
+    "foundationDate": "1876-11-01",
+    "population": 483200
+  },
+  {
+    "code": "NZ",
+    "name": "Bay of Plenty",
+    "stateCode": "BOP",
+    "foundationDate": "1876-11-01",
+    "population": 308499
+  },
+  {
+    "code": "NZ",
+    "name": "Otago",
+    "stateCode": "OTA",
+    "foundationDate": "1853-12-17",
+    "population": 232300
+  },
+  {
+    "code": "NZ",
+    "name": "Hawke's Bay",
+    "stateCode": "HKB",
+    "foundationDate": "1858-11-01",
+    "population": 176500
+  },
+  {
+    "code": "FR",
+    "name": "Île-de-France",
+    "stateCode": "IDF",
+    "foundationDate": null,
+    "population": 12278210
+  },
+  {
+    "code": "FR",
+    "name": "Provence-Alpes-Côte d'Azur",
+    "stateCode": "PAC",
+    "foundationDate": null,
+    "population": 5055651
+  },
+  {
+    "code": "FR",
+    "name": "Auvergne-Rhône-Alpes",
+    "stateCode": "ARA",
+    "foundationDate": null,
+    "population": 8000000
+  },
+  {
+    "code": "ES",
+    "name": "Andalusia",
+    "stateCode": "AN",
+    "foundationDate": null,
+    "population": 8414240
+  },
+  {
+    "code": "ES",
+    "name": "Catalonia",
+    "stateCode": "CT",
+    "foundationDate": null,
+    "population": 7619500
+  },
+  {
+    "code": "ES",
+    "name": "Madrid",
+    "stateCode": "MD",
+    "foundationDate": null,
+    "population": 6661949
+  },
+  {
+    "code": "ES",
+    "name": "Valencian Community",
+    "stateCode": "VC",
+    "foundationDate": null,
+    "population": 5003769
+  },
+  {
+    "code": "PT",
+    "name": "Lisbon",
+    "stateCode": "11",
+    "foundationDate": null,
+    "population": 2827512
+  },
+  {
+    "code": "PT",
+    "name": "Porto",
+    "stateCode": "13",
+    "foundationDate": null,
+    "population": 2143491
+  },
+  {
+    "code": "PT",
+    "name": "North",
+    "stateCode": "03",
+    "foundationDate": null,
+    "population": 2219524
+  },
+  {
+    "code": "PT",
+    "name": "Central",
+    "stateCode": "06",
+    "foundationDate": null,
+    "population": 2316120
+  },
+  {
+    "code": "PT",
+    "name": "Alentejo",
+    "stateCode": "07",
+    "foundationDate": null,
+    "population": 760000
+  },
+  {
+    "code": "PT",
+    "name": "Algarve",
+    "stateCode": "08",
+    "foundationDate": null,
+    "population": 450484
+  },
+  {
+    "code": "PT",
+    "name": "Azores",
+    "stateCode": "20",
+    "foundationDate": null,
+    "population": 246772
+  },
+  {
+    "code": "PT",
+    "name": "Madeira",
+    "stateCode": "30",
+    "foundationDate": null,
+    "population": 253000
+  },
+  {
+    "code": "DE",
+    "name": "Bavaria",
+    "stateCode": "BY",
+    "foundationDate": null,
+    "population": 13076721
+  },
+  {
+    "code": "DE",
+    "name": "North Rhine-Westphalia",
+    "stateCode": "NW",
+    "foundationDate": null,
+    "population": 17947221
+  },
+  {
+    "code": "DE",
+    "name": "Baden-Württemberg",
+    "stateCode": "BW",
+    "foundationDate": null,
+    "population": 11100394
+  },
+  {
+    "code": "DE",
+    "name": "Hesse",
+    "stateCode": "HE",
+    "foundationDate": null,
+    "population": 6288080
+  },
+  {
+    "code": "DE",
+    "name": "Lower Saxony",
+    "stateCode": "NI",
+    "foundationDate": null,
+    "population": 7982448
+  },
+  {
+    "code": "DE",
+    "name": "Saxony",
+    "stateCode": "SN",
+    "foundationDate": null,
+    "population": 4077937
+  },
+  {
+    "code": "DE",
+    "name": "Rhineland-Palatinate",
+    "stateCode": "RP",
+    "foundationDate": null,
+    "population": 4093903
+  },
+  {
+    "code": "DE",
+    "name": "Berlin",
+    "stateCode": "BE",
+    "foundationDate": null,
+    "population": 3644826
+  },
+  {
+    "code": "DE",
+    "name": "Schleswig-Holstein",
+    "stateCode": "SH",
+    "foundationDate": null,
+    "population": 2896712
+  },
+  {
+    "code": "DE",
+    "name": "Brandenburg",
+    "stateCode": "BB",
+    "foundationDate": null,
+    "population": 2521893
+  },
+  {
+    "code": "DE",
+    "name": "Saxony-Anhalt",
+    "stateCode": "ST",
+    "foundationDate": null,
+    "population": 2194782
+  },
+  {
+    "code": "DE",
+    "name": "Thuringia",
+    "stateCode": "TH",
+    "foundationDate": null,
+    "population": 2143145
+  },
+  {
+    "code": "DE",
+    "name": "Mecklenburg-Vorpommern",
+    "stateCode": "MV",
+    "foundationDate": null,
+    "population": 1608138
+  },
+  {
+    "code": "DE",
+    "name": "Saarland",
+    "stateCode": "SL",
+    "foundationDate": null,
+    "population": 990509
+  },
+  {
+    "code": "DE",
+    "name": "Bremen",
+    "stateCode": "HB",
+    "foundationDate": null,
+    "population": 681202
+  },
+  {
+    "code": "DE",
+    "name": "Hamburg",
+    "stateCode": "HH",
+    "foundationDate": null,
+    "population": 1847253
+  },
+  {
+    "code": "IT",
+    "name": "Lombardy",
+    "stateCode": "LO",
+    "foundationDate": null,
+    "population": 10060574
+  },
+  {
+    "code": "IT",
+    "name": "Lazio",
+    "stateCode": "LA",
+    "foundationDate": null,
+    "population": 5879082
+  },
+  {
+    "code": "IT",
+    "name": "Sicily",
+    "stateCode": "SI",
+    "foundationDate": null,
+    "population": 4999891
+  },
+  {
+    "code": "IT",
+    "name": "Veneto",
+    "stateCode": "VE",
+    "foundationDate": null,
+    "population": 4905854
+  },
+  {
+    "code": "IT",
+    "name": "Emilia-Romagna",
+    "stateCode": "ER",
+    "foundationDate": null,
+    "population": 4459477
+  },
+  {
+    "code": "IT",
+    "name": "Piedmont",
+    "stateCode": "PI",
+    "foundationDate": null,
+    "population": 4356406
+  },
+  {
+    "code": "IT",
+    "name": "Apulia",
+    "stateCode": "PU",
+    "foundationDate": null,
+    "population": 4029053
+  },
+  {
+    "code": "IT",
+    "name": "Calabria",
+    "stateCode": "CA",
+    "foundationDate": null,
+    "population": 1947131
+  },
+  {
+    "code": "IT",
+    "name": "Tuscany",
+    "stateCode": "TU",
+    "foundationDate": null,
+    "population": 3729641
+  },
+  {
+    "code": "IT",
+    "name": "Sardinia",
+    "stateCode": "SA",
+    "foundationDate": null,
+    "population": 1653135
+  },
+  {
+    "code": "IT",
+    "name": "Liguria",
+    "stateCode": "LI",
+    "foundationDate": null,
+    "population": 1550640
+  },
+  {
+    "code": "IT",
+    "name": "Umbria",
+    "stateCode": "UM",
+    "foundationDate": null,
+    "population": 882015
+  },
+  {
+    "code": "IT",
+    "name": "Marche",
+    "stateCode": "MA",
+    "foundationDate": null,
+    "population": 1525271
+  },
+  {
+    "code": "IT",
+    "name": "Abruzzo",
+    "stateCode": "AB",
+    "foundationDate": null,
+    "population": 1311580
+  },
+  {
+    "code": "IT",
+    "name": "Friuli-Venezia Giulia",
+    "stateCode": "FR",
+    "foundationDate": null,
+    "population": 1215220
+  },
+  {
+    "code": "IT",
+    "name": "Trentino-Alto Adige",
+    "stateCode": "TA",
+    "foundationDate": null,
+    "population": 1072276
+  },
+  {
+    "code": "NO",
+    "name": "Oslo",
+    "stateCode": "03",
+    "foundationDate": null,
+    "population": 693494
+  },
+  {
+    "code": "NO",
+    "name": "Viken",
+    "stateCode": "30",
+    "foundationDate": null,
+    "population": 1242720
+  },
+  {
+    "code": "NO",
+    "name": "Vestland",
+    "stateCode": "46",
+    "foundationDate": null,
+    "population": 636531
+  },
+  {
+    "code": "FI",
+    "name": "Uusimaa",
+    "stateCode": "18",
+    "foundationDate": null,
+    "population": 1663200
+  },
+  {
+    "code": "FI",
+    "name": "Pirkanmaa",
+    "stateCode": "11",
+    "foundationDate": null,
+    "population": 520532
+  },
+  {
+    "code": "FI",
+    "name": "Southwest Finland",
+    "stateCode": "02",
+    "foundationDate": null,
+    "population": 484718
+  },
+  {
+    "code": "DK",
+    "name": "Capital Region",
+    "stateCode": "84",
+    "foundationDate": null,
+    "population": 1830000
+  },
+  {
+    "code": "DK",
+    "name": "Central Denmark Region",
+    "stateCode": "82",
+    "foundationDate": null,
+    "population": 1330000
+  },
+  {
+    "code": "DK",
+    "name": "North Denmark Region",
+    "stateCode": "81",
+    "foundationDate": null,
+    "population": 590000
+  },
+  {
+    "code": "SE",
+    "name": "Stockholm",
+    "stateCode": "AB",
+    "foundationDate": null,
+    "population": 2370000
+  },
+  {
+    "code": "SE",
+    "name": "Västra Götaland",
+    "stateCode": "O",
+    "foundationDate": null,
+    "population": 1730000
+  },
+  {
+    "code": "SE",
+    "name": "Skåne",
+    "stateCode": "M",
+    "foundationDate": null,
+    "population": 1380000
+  },
+  {
+    "code": "JP",
+    "name": "Hokkaido",
+    "stateCode": "01",
+    "foundationDate": null,
+    "population": 5381733
+  },
+  {
+    "code": "JP",
+    "name": "Aomori",
+    "stateCode": "02",
+    "foundationDate": null,
+    "population": 1279594
+  },
+  {
+    "code": "JP",
+    "name": "Iwate",
+    "stateCode": "03",
+    "foundationDate": null,
+    "population": 1244537
+  },
+  {
+    "code": "JP",
+    "name": "Miyagi",
+    "stateCode": "04",
+    "foundationDate": null,
+    "population": 2333899
+  },
+  {
+    "code": "JP",
+    "name": "Akita",
+    "stateCode": "05",
+    "foundationDate": null,
+    "population": 1023119
+  },
+  {
+    "code": "JP",
+    "name": "Yamagata",
+    "stateCode": "06",
+    "foundationDate": null,
+    "population": 1123891
+  },
+  {
+    "code": "JP",
+    "name": "Fukushima",
+    "stateCode": "07",
+    "foundationDate": null,
+    "population": 1914039
+  },
+  {
+    "code": "JP",
+    "name": "Ibaraki",
+    "stateCode": "08",
+    "foundationDate": null,
+    "population": 2916976
+  },
+  {
+    "code": "JP",
+    "name": "Tochigi",
+    "stateCode": "09",
+    "foundationDate": null,
+    "population": 1974255
+  },
+  {
+    "code": "JP",
+    "name": "Gunma",
+    "stateCode": "10",
+    "foundationDate": null,
+    "population": 1973115
+  },
+  {
+    "code": "JP",
+    "name": "Saitama",
+    "stateCode": "11",
+    "foundationDate": null,
+    "population": 7266534
+  },
+  {
+    "code": "JP",
+    "name": "Chiba",
+    "stateCode": "12",
+    "foundationDate": null,
+    "population": 6222666
+  },
+  {
+    "code": "JP",
+    "name": "Tokyo",
+    "stateCode": "13",
+    "foundationDate": null,
+    "population": 13929286
+  },
+  {
+    "code": "JP",
+    "name": "Kanagawa",
+    "stateCode": "14",
+    "foundationDate": null,
+    "population": 9200166
+  },
+  {
+    "code": "JP",
+    "name": "Niigata",
+    "stateCode": "15",
+    "foundationDate": null,
+    "population": 2304264
+  },
+  {
+    "code": "JP",
+    "name": "Toyama",
+    "stateCode": "16",
+    "foundationDate": null,
+    "population": 1066328
+  },
+  {
+    "code": "JP",
+    "name": "Ishikawa",
+    "stateCode": "17",
+    "foundationDate": null,
+    "population": 1154008
+  },
+  {
+    "code": "JP",
+    "name": "Fukui",
+    "stateCode": "18",
+    "foundationDate": null,
+    "population": 786740
+  },
+  {
+    "code": "JP",
+    "name": "Yamanashi",
+    "stateCode": "19",
+    "foundationDate": null,
+    "population": 834930
+  },
+  {
+    "code": "JP",
+    "name": "Nagano",
+    "stateCode": "20",
+    "foundationDate": null,
+    "population": 2098804
+  },
+  {
+    "code": "JP",
+    "name": "Gifu",
+    "stateCode": "21",
+    "foundationDate": null,
+    "population": 2003145
+  },
+  {
+    "code": "JP",
+    "name": "Shizuoka",
+    "stateCode": "22",
+    "foundationDate": null,
+    "population": 3700305
+  },
+  {
+    "code": "JP",
+    "name": "Aichi",
+    "stateCode": "23",
+    "foundationDate": null,
+    "population": 7483128
+  },
+  {
+    "code": "JP",
+    "name": "Mie",
+    "stateCode": "24",
+    "foundationDate": null,
+    "population": 1815865
+  },
+  {
+    "code": "JP",
+    "name": "Shiga",
+    "stateCode": "25",
+    "foundationDate": null,
+    "population": 1412916
+  },
+  {
+    "code": "JP",
+    "name": "Kyoto",
+    "stateCode": "26",
+    "foundationDate": null,
+    "population": 2610353
+  },
+  {
+    "code": "JP",
+    "name": "Osaka",
+    "stateCode": "27",
+    "foundationDate": null,
+    "population": 8839469
+  },
+  {
+    "code": "JP",
+    "name": "Hyogo",
+    "stateCode": "28",
+    "foundationDate": null,
+    "population": 5534800
+  },
+  {
+    "code": "JP",
+    "name": "Nara",
+    "stateCode": "29",
+    "foundationDate": null,
+    "population": 1364316
+  },
+  {
+    "code": "JP",
+    "name": "Wakayama",
+    "stateCode": "30",
+    "foundationDate": null,
+    "population": 963579
+  },
+  {
+    "code": "JP",
+    "name": "Tottori",
+    "stateCode": "31",
+    "foundationDate": null,
+    "population": 573441
+  },
+  {
+    "code": "JP",
+    "name": "Shimane",
+    "stateCode": "32",
+    "foundationDate": null,
+    "population": 694352
+  },
+  {
+    "code": "JP",
+    "name": "Okayama",
+    "stateCode": "33",
+    "foundationDate": null,
+    "population": 1921525
+  },
+  {
+    "code": "JP",
+    "name": "Hiroshima",
+    "stateCode": "34",
+    "foundationDate": null,
+    "population": 2843990
+  },
+  {
+    "code": "JP",
+    "name": "Yamaguchi",
+    "stateCode": "35",
+    "foundationDate": null,
+    "population": 1404729
+  },
+  {
+    "code": "JP",
+    "name": "Tokushima",
+    "stateCode": "36",
+    "foundationDate": null,
+    "population": 755733
+  },
+  {
+    "code": "JP",
+    "name": "Kagawa",
+    "stateCode": "37",
+    "foundationDate": null,
+    "population": 976263
+  },
+  {
+    "code": "JP",
+    "name": "Ehime",
+    "stateCode": "38",
+    "foundationDate": null,
+    "population": 1385262
+  },
+  {
+    "code": "JP",
+    "name": "Kochi",
+    "stateCode": "39",
+    "foundationDate": null,
+    "population": 728276
+  },
+  {
+    "code": "JP",
+    "name": "Fukuoka",
+    "stateCode": "40",
+    "foundationDate": null,
+    "population": 5101556
+  },
+  {
+    "code": "JP",
+    "name": "Saga",
+    "stateCode": "41",
+    "foundationDate": null,
+    "population": 832832
+  },
+  {
+    "code": "JP",
+    "name": "Nagasaki",
+    "stateCode": "42",
+    "foundationDate": null,
+    "population": 1377187
+  },
+  {
+    "code": "JP",
+    "name": "Kumamoto",
+    "stateCode": "43",
+    "foundationDate": null,
+    "population": 1786170
+  },
+  {
+    "code": "JP",
+    "name": "Oita",
+    "stateCode": "44",
+    "foundationDate": null,
+    "population": 1166338
+  },
+  {
+    "code": "JP",
+    "name": "Miyazaki",
+    "stateCode": "45",
+    "foundationDate": null,
+    "population": 1104069
+  },
+  {
+    "code": "JP",
+    "name": "Kagoshima",
+    "stateCode": "46",
+    "foundationDate": null,
+    "population": 1648177
+  },
+  {
+    "code": "JP",
+    "name": "Okinawa",
+    "stateCode": "47",
+    "foundationDate": null,
+    "population": 1433566
+  },
+  {
+    "code": "KR",
+    "name": "Seoul",
+    "stateCode": "11",
+    "foundationDate": null,
+    "population": 9720846
+  },
+  {
+    "code": "KR",
+    "name": "Busan",
+    "stateCode": "26",
+    "foundationDate": null,
+    "population": 3413841
+  },
+  {
+    "code": "KR",
+    "name": "Daegu",
+    "stateCode": "27",
+    "foundationDate": null,
+    "population": 2438031
+  },
+  {
+    "code": "KR",
+    "name": "Incheon",
+    "stateCode": "28",
+    "foundationDate": null,
+    "population": 2940436
+  },
+  {
+    "code": "KR",
+    "name": "Gwangju",
+    "stateCode": "29",
+    "foundationDate": null,
+    "population": 1502881
+  },
+  {
+    "code": "KR",
+    "name": "Daejeon",
+    "stateCode": "30",
+    "foundationDate": null,
+    "population": 1538394
+  },
+  {
+    "code": "KR",
+    "name": "Ulsan",
+    "stateCode": "31",
+    "foundationDate": null,
+    "population": 1166037
+  },
+  {
+    "code": "KR",
+    "name": "Gyeonggi",
+    "stateCode": "41",
+    "foundationDate": null,
+    "population": 13427014
+  },
+  {
+    "code": "KR",
+    "name": "Gangwon",
+    "stateCode": "42",
+    "foundationDate": null,
+    "population": 1542379
+  },
+  {
+    "code": "KR",
+    "name": "North Chungcheong",
+    "stateCode": "43",
+    "foundationDate": null,
+    "population": 1533011
+  },
+  {
+    "code": "KR",
+    "name": "South Chungcheong",
+    "stateCode": "44",
+    "foundationDate": null,
+    "population": 2115825
+  },
+  {
+    "code": "CN",
+    "name": "Anhui",
+    "stateCode": "AH",
+    "foundationDate": null,
+    "population": 63240000
+  },
+  {
+    "code": "CN",
+    "name": "Beijing",
+    "stateCode": "BJ",
+    "foundationDate": null,
+    "population": 21540000
+  },
+  {
+    "code": "CN",
+    "name": "Chongqing",
+    "stateCode": "CQ",
+    "foundationDate": null,
+    "population": 31020000
+  },
+  {
+    "code": "CN",
+    "name": "Fujian",
+    "stateCode": "FJ",
+    "foundationDate": null,
+    "population": 39410000
+  },
+  {
+    "code": "CN",
+    "name": "Gansu",
+    "stateCode": "GS",
+    "foundationDate": null,
+    "population": 26370000
+  },
+  {
+    "code": "CN",
+    "name": "Guangdong",
+    "stateCode": "GD",
+    "foundationDate": null,
+    "population": 113460000
+  },
+  {
+    "code": "CN",
+    "name": "Guangxi",
+    "stateCode": "GX",
+    "foundationDate": null,
+    "population": 49260000
+  },
+  {
+    "code": "CN",
+    "name": "Guizhou",
+    "stateCode": "GZ",
+    "foundationDate": null,
+    "population": 36000000
+  },
+  {
+    "code": "CN",
+    "name": "Hainan",
+    "stateCode": "HI",
+    "foundationDate": null,
+    "population": 9340000
+  },
+  {
+    "code": "CN",
+    "name": "Hebei",
+    "stateCode": "HE",
+    "foundationDate": null,
+    "population": 75560000
+  },
+  {
+    "code": "CN",
+    "name": "Heilongjiang",
+    "stateCode": "HL",
+    "foundationDate": null,
+    "population": 37730000
+  },
+  {
+    "code": "CN",
+    "name": "Henan",
+    "stateCode": "HA",
+    "foundationDate": null,
+    "population": 96050000
+  },
+  {
+    "code": "CN",
+    "name": "Hubei",
+    "stateCode": "HB",
+    "foundationDate": null,
+    "population": 59170000
+  },
+  {
+    "code": "CN",
+    "name": "Hunan",
+    "stateCode": "HN",
+    "foundationDate": null,
+    "population": 68990000
+  },
+  {
+    "code": "CN",
+    "name": "Inner Mongolia",
+    "stateCode": "NM",
+    "foundationDate": null,
+    "population": 25340000
+  },
+  {
+    "code": "CN",
+    "name": "Jiangsu",
+    "stateCode": "JS",
+    "foundationDate": null,
+    "population": 80510000
+  },
+  {
+    "code": "CN",
+    "name": "Jiangxi",
+    "stateCode": "JX",
+    "foundationDate": null,
+    "population": 46480000
+  },
+  {
+    "code": "CN",
+    "name": "Jilin",
+    "stateCode": "JL",
+    "foundationDate": null,
+    "population": 27040000
+  },
+  {
+    "code": "CN",
+    "name": "Liaoning",
+    "stateCode": "LN",
+    "foundationDate": null,
+    "population": 43590000
+  },
+  {
+    "code": "CN",
+    "name": "Ningxia",
+    "stateCode": "NX",
+    "foundationDate": null,
+    "population": 6880000
+  },
+  {
+    "code": "CN",
+    "name": "Qinghai",
+    "stateCode": "QH",
+    "foundationDate": null,
+    "population": 6030000
+  },
+  {
+    "code": "CN",
+    "name": "Shaanxi",
+    "stateCode": "SN",
+    "foundationDate": null,
+    "population": 38640000
+  },
+  {
+    "code": "CN",
+    "name": "Shandong",
+    "stateCode": "SD",
+    "foundationDate": null,
+    "population": 100470000
+  },
+  {
+    "code": "CN",
+    "name": "Shanghai",
+    "stateCode": "SH",
+    "foundationDate": null,
+    "population": 24240000
+  },
+  {
+    "code": "CN",
+    "name": "Shanxi",
+    "stateCode": "SX",
+    "foundationDate": null,
+    "population": 37180000
+  },
+  {
+    "code": "CN",
+    "name": "Sichuan",
+    "stateCode": "SC",
+    "foundationDate": null,
+    "population": 83410000
+  },
+  {
+    "code": "CN",
+    "name": "Tianjin",
+    "stateCode": "TJ",
+    "foundationDate": null,
+    "population": 15620000
+  },
+  {
+    "code": "CN",
+    "name": "Tibet",
+    "stateCode": "XZ",
+    "foundationDate": null,
+    "population": 3440000
+  },
+  {
+    "code": "CN",
+    "name": "Xinjiang",
+    "stateCode": "XJ",
+    "foundationDate": null,
+    "population": 24870000
+  },
+  {
+    "code": "CN",
+    "name": "Yunnan",
+    "stateCode": "YN",
+    "foundationDate": null,
+    "population": 48300000
+  },
+  {
+    "code": "CN",
+    "name": "Zhejiang",
+    "stateCode": "ZJ",
+    "foundationDate": null,
+    "population": 57370000
+  },
+  {
+    "code": "UA",
+    "name": "Kyiv",
+    "stateCode": "30",
+    "foundationDate": null,
+    "population": 2884000
+  },
+  {
+    "code": "UA",
+    "name": "Kharkiv",
+    "stateCode": "63",
+    "foundationDate": null,
+    "population": 1441000
+  },
+  {
+    "code": "UA",
+    "name": "Odesa",
+    "stateCode": "51",
+    "foundationDate": null,
+    "population": 2384000
+  },
+  {
+    "code": "UA",
+    "name": "Dnipro",
+    "stateCode": "12",
+    "foundationDate": null,
+    "population": 1168000
+  },
+  {
+    "code": "UA",
+    "name": "Donetsk",
+    "stateCode": "14",
+    "foundationDate": null,
+    "population": 426000
+  },
+  {
+    "code": "UA",
+    "name": "Zaporizhzhia",
+    "stateCode": "23",
+    "foundationDate": null,
+    "population": 750000
+  },
+  {
+    "code": "UA",
+    "name": "Lviv",
+    "stateCode": "46",
+    "foundationDate": null,
+    "population": 724000
+  },
+  {
+    "code": "UA",
+    "name": "Kryvyi Rih",
+    "stateCode": "35",
+    "foundationDate": null,
+    "population": 652000
+  },
+  {
+    "code": "UA",
+    "name": "Mykolaiv",
+    "stateCode": "48",
+    "foundationDate": null,
+    "population": 480000
+  },
+  {
+    "code": "UA",
+    "name": "Mariupol",
+    "stateCode": "15",
+    "foundationDate": null,
+    "population": 450000
+  },
+  {
+    "code": "UA",
+    "name": "Luhansk",
+    "stateCode": "09",
+    "foundationDate": null,
+    "population": 400000
+  },
+  {
+    "code": "UA",
+    "name": "Vinnytsia",
+    "stateCode": "05",
+    "foundationDate": null,
+    "population": 370000
+  },
+  {
+    "code": "UA",
+    "name": "Makiivka",
+    "stateCode": "16",
+    "foundationDate": null,
+    "population": 350000
+  },
+  {
+    "code": "LV",
+    "name": "Riga",
+    "stateCode": "RIX",
+    "foundationDate": null,
+    "population": 632614
+  },
+  {
+    "code": "LT",
+    "name": "Vilnius",
+    "stateCode": "VL",
+    "foundationDate": null,
+    "population": 580020
+  },
+  {
+    "code": "EE",
+    "name": "Tallinn",
+    "stateCode": "37",
+    "foundationDate": null,
+    "population": 437619
+  },
+  {
+    "code": "EE",
+    "name": "Tartu",
+    "stateCode": "78",
+    "foundationDate": null,
+    "population": 101092
+  },
+  {
+    "code": "EE",
+    "name": "Pärnu",
+    "stateCode": "67",
+    "foundationDate": null,
+    "population": 50142
+  },
+  {
+    "code": "EE",
+    "name": "Kohtla-Järve",
+    "stateCode": "49",
+    "foundationDate": null,
+    "population": 36159
+  },
+  {
+    "code": "EE",
+    "name": "Viljandi",
+    "stateCode": "82",
+    "foundationDate": null,
+    "population": 17492
+  },
+  {
+    "code": "EE",
+    "name": "Maardu",
+    "stateCode": "51",
+    "foundationDate": null,
+    "population": 16630
+  },
+  {
+    "code": "EE",
+    "name": "Rakvere",
+    "stateCode": "59",
+    "foundationDate": null,
+    "population": 15661
+  },
+  {
+    "code": "EE",
+    "name": "Sillamäe",
+    "stateCode": "74",
+    "foundationDate": null,
+    "population": 13100
+  },
+  {
+    "code": "EE",
+    "name": "Kuressaare",
+    "stateCode": "47",
+    "foundationDate": null,
+    "population": 13099
+  },
+  {
+    "code": "EE",
+    "name": "Võru",
+    "stateCode": "84",
+    "foundationDate": null,
+    "population": 13000
+  },
+  {
+    "code": "EE",
+    "name": "Valga",
+    "stateCode": "79",
+    "foundationDate": null,
+    "population": 12000
+  },
+  {
+    "code": "EE",
+    "name": "Jõhvi",
+    "stateCode": "45",
+    "foundationDate": null,
+    "population": 10000
+  },
+  {
+    "code": "EE",
+    "name": "Paide",
+    "stateCode": "57",
+    "foundationDate": null,
+    "population": 10000
+  },
+  {
+    "code": "EE",
+    "name": "Keila",
+    "stateCode": "43",
+    "foundationDate": null,
+    "population": 10000
+  },
+  {
+    "code": "EE",
+    "name": "Kiviõli",
+    "stateCode": "48",
+    "foundationDate": null,
+    "population": 10000
+  },
+  {
+    "code": "EE",
+    "name": "Tapa",
+    "stateCode": "77",
+    "foundationDate": null,
+    "population": 10000
+  },
+  {
+    "code": "EE",
+    "name": "Põlva",
+    "stateCode": "65",
+    "foundationDate": null,
+    "population": 10000
+  },
+  {
+    "code": "EE",
+    "name": "Rapla",
+    "stateCode": "58",
+    "foundationDate": null,
+    "population": 10000
+  },
+  {
+    "code": "EE",
+    "name": "Põltsamaa",
+    "stateCode": "64",
+    "foundationDate": null,
+    "population": 10000
+  },
+  {
+    "code": "EE",
+    "name": "Kunda",
+    "stateCode": "50",
+    "foundationDate": null,
+    "population": 10000
+  },
+  {
+    "code": "ET",
+    "name": "Addis Ababa",
+    "stateCode": "44",
+    "foundationDate": null,
+    "population": 3384569
+  },
+  {
+    "code": "ET",
+    "name": "Dire Dawa",
+    "stateCode": "DD",
+    "foundationDate": null,
+    "population": 375000
+  },
+  {
+    "code": "ET",
+    "name": "Oromia",
+    "stateCode": "OR",
+    "foundationDate": null,
+    "population": 35300000
+  },
+  {
+    "code": "ET",
+    "name": "Amhara",
+    "stateCode": "AM",
+    "foundationDate": null,
+    "population": 21400000
+  },
+  {
+    "code": "ET",
+    "name": "Southern Nations, Nationalities, and Peoples' Region",
+    "stateCode": "SN",
+    "foundationDate": null,
+    "population": 20000000
+  },
+  {
+    "code": "ET",
+    "name": "Tigray",
+    "stateCode": "TI",
+    "foundationDate": null,
+    "population": 6000000
+  },
+  {
+    "code": "ET",
+    "name": "Somali",
+    "stateCode": "SO",
+    "foundationDate": null,
+    "population": 5000000
+  },
+  {
+    "code": "ET",
+    "name": "Afar",
+    "stateCode": "AF",
+    "foundationDate": null,
+    "population": 2000000
+  },
+  {
+    "code": "ET",
+    "name": "Benishangul-Gumuz",
+    "stateCode": "BE",
+    "foundationDate": null,
+    "population": 1000000
+  },
+  {
+    "code": "ET",
+    "name": "Gambela",
+    "stateCode": "GA",
+    "foundationDate": null,
+    "population": 400000
+  },
+  {
+    "code": "ET",
+    "name": "Harari",
+    "stateCode": "HA",
+    "foundationDate": null,
+    "population": 200000
+  },
+  {
+    "code": "AO",
+    "name": "Luanda",
+    "stateCode": "LU",
+    "foundationDate": null,
+    "population": 8410000
+  },
+  {
+    "code": "AO",
+    "name": "Huambo",
+    "stateCode": "HU",
+    "foundationDate": null,
+    "population": 2250000
+  },
+  {
+    "code": "AO",
+    "name": "Benguela",
+    "stateCode": "BG",
+    "foundationDate": null,
+    "population": 2000000
+  },
+  {
+    "code": "AO",
+    "name": "Cuanza Sul",
+    "stateCode": "CC",
+    "foundationDate": null,
+    "population": 1800000
+  },
+  {
+    "code": "AO",
+    "name": "Cuanza Norte",
+    "stateCode": "CA",
+    "foundationDate": null,
+    "population": 1500000
+  },
+  {
+    "code": "AO",
+    "name": "Malanje",
+    "stateCode": "MA",
+    "foundationDate": null,
+    "population": 1300000
+  },
+  {
+    "code": "AO",
+    "name": "Uíge",
+    "stateCode": "UI",
+    "foundationDate": null,
+    "population": 1200000
+  },
+  {
+    "code": "AO",
+    "name": "Namibe",
+    "stateCode": "NM",
+    "foundationDate": null,
+    "population": 1100000
+  },
+  {
+    "code": "AO",
+    "name": "Huila",
+    "stateCode": "HL",
+    "foundationDate": null,
+    "population": 1000000
+  },
+  {
+    "code": "AO",
+    "name": "Bengo",
+    "stateCode": "BE",
+    "foundationDate": null,
+    "population": 1000000
+  },
+  {
+    "code": "AO",
+    "name": "Lunda Sul",
+    "stateCode": "LS",
+    "foundationDate": null,
+    "population": 1000000
+  },
+  {
+    "code": "AO",
+    "name": "Lunda Norte",
+    "stateCode": "LN",
+    "foundationDate": null,
+    "population": 1000000
+  }
+]

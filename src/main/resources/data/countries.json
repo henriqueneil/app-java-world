@@ -1,0 +1,1712 @@
+[
+  {
+    "code": "AF",
+    "name": "Afghanistan",
+    "capital": "Kabul",
+    "currency": "Afghani",
+    "population": 38928346,
+    "continent": "Asia",
+    "independenceDay": "1919-08-19"
+  },
+  {
+    "code": "AL",
+    "name": "Albania",
+    "capital": "Tirana",
+    "currency": "Lek",
+    "population": 2877797,
+    "continent": "Europe",
+    "independenceDay": "1912-11-28"
+  },
+  {
+    "code": "DZ",
+    "name": "Algeria",
+    "capital": "Algiers",
+    "currency": "Dinar",
+    "population": 43851044,
+    "continent": "Africa",
+    "independenceDay": "1962-07-05"
+  },
+  {
+    "code": "AD",
+    "name": "Andorra",
+    "capital": "Andorra la Vella",
+    "currency": "Euro",
+    "population": 77265,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "capital": "Luanda",
+    "currency": "Kwanza",
+    "population": 32866272,
+    "continent": "Africa",
+    "independenceDay": "1975-11-11"
+  },
+  {
+    "code": "AG",
+    "name": "Antigua and Barbuda",
+    "capital": "Saint John's",
+    "currency": "East Caribbean Dollar",
+    "population": 97929,
+    "continent": "North America",
+    "independenceDay": "1981-11-01"
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "capital": "Buenos Aires",
+    "currency": "Peso",
+    "population": 45195774,
+    "continent": "South America",
+    "independenceDay": "1816-07-09"
+  },
+  {
+    "code": "AM",
+    "name": "Armenia",
+    "capital": "Yerevan",
+    "currency": "Dram",
+    "population": 2963243,
+    "continent": "Asia",
+    "independenceDay": "1991-09-21"
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "capital": "Canberra",
+    "currency": "Australian Dollar",
+    "population": 25687041,
+    "continent": "Oceania",
+    "independenceDay": null
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "capital": "Vienna",
+    "currency": "Euro",
+    "population": 9006398,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaijan",
+    "capital": "Baku",
+    "currency": "Manat",
+    "population": 10139177,
+    "continent": "Asia",
+    "independenceDay": "1991-10-18"
+  },
+  {
+    "code": "BS",
+    "name": "Bahamas",
+    "capital": "Nassau",
+    "currency": "Bahamian Dollar",
+    "population": 393244,
+    "continent": "North America",
+    "independenceDay": "1973-07-10"
+  },
+  {
+    "code": "BH",
+    "name": "Bahrain",
+    "capital": "Manama",
+    "currency": "Bahraini Dinar",
+    "population": 1701575,
+    "continent": "Asia",
+    "independenceDay": "1971-08-15"
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "capital": "Dhaka",
+    "currency": "Taka",
+    "population": 164689383,
+    "continent": "Asia",
+    "independenceDay": "1971-03-26"
+  },
+  {
+    "code": "BB",
+    "name": "Barbados",
+    "capital": "Bridgetown",
+    "currency": "Barbadian Dollar",
+    "population": 287375,
+    "continent": "North America",
+    "independenceDay": "1966-11-30"
+  },
+  {
+    "code": "BY",
+    "name": "Belarus",
+    "capital": "Minsk",
+    "currency": "Belarusian Ruble",
+    "population": 9449323,
+    "continent": "Europe",
+    "independenceDay": "1991-08-25"
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "capital": "Brussels",
+    "currency": "Euro",
+    "population": 11589623,
+    "continent": "Europe",
+    "independenceDay": "1830-10-04"
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "capital": "Belmopan",
+    "currency": "Belize Dollar",
+    "population": 397621,
+    "continent": "North America",
+    "independenceDay": "1981-09-21"
+  },
+  {
+    "code": "BJ",
+    "name": "Benin",
+    "capital": "Porto-Novo",
+    "currency": "West African CFA Franc",
+    "population": 12123200,
+    "continent": "Africa",
+    "independenceDay": "1960-08-01"
+  },
+  {
+    "code": "BT",
+    "name": "Bhutan",
+    "capital": "Thimphu",
+    "currency": "Ngultrum",
+    "population": 771608,
+    "continent": "Asia",
+    "independenceDay": null
+  },
+  {
+    "code": "BO",
+    "name": "Bolivia",
+    "capital": "Sucre",
+    "currency": "Boliviano",
+    "population": 11673021,
+    "continent": "South America",
+    "independenceDay": "1825-08-06"
+  },
+  {
+    "code": "BA",
+    "name": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "currency": "Convertible Mark",
+    "population": 3280819,
+    "continent": "Europe",
+    "independenceDay": "1992-03-01"
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "capital": "Gaborone",
+    "currency": "Pula",
+    "population": 2351627,
+    "continent": "Africa",
+    "independenceDay": "1966-09-30"
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "capital": "Brasília",
+    "currency": "Real",
+    "population": 212559417,
+    "continent": "South America",
+    "independenceDay": "1822-09-07"
+  },
+  {
+    "code": "BN",
+    "name": "Brunei",
+    "capital": "Bandar Seri Begawan",
+    "currency": "Brunei Dollar",
+    "population": 437479,
+    "continent": "Asia",
+    "independenceDay": "1984-01-01"
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "capital": "Sofia",
+    "currency": "Lev",
+    "population": 6948445,
+    "continent": "Europe",
+    "independenceDay": "1908-09-22"
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "currency": "West African CFA Franc",
+    "population": 20903273,
+    "continent": "Africa",
+    "independenceDay": "1960-08-05"
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "capital": "Gitega",
+    "currency": "Burundian Franc",
+    "population": 11890784,
+    "continent": "Africa",
+    "independenceDay": "1962-07-01"
+  },
+  {
+    "code": "KH",
+    "name": "Cambodia",
+    "capital": "Phnom Penh",
+    "currency": "Riel",
+    "population": 16718965,
+    "continent": "Asia",
+    "independenceDay": "1953-11-09"
+  },
+  {
+    "code": "CM",
+    "name": "Cameroon",
+    "capital": "Yaoundé",
+    "currency": "Central African CFA Franc",
+    "population": 26545863,
+    "continent": "Africa",
+    "independenceDay": "1960-01-01"
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "capital": "Ottawa",
+    "currency": "Canadian Dollar",
+    "population": 38005238,
+    "continent": "North America",
+    "independenceDay": "1867-07-01"
+  },
+  {
+    "code": "CV",
+    "name": "Cape Verde",
+    "capital": "Praia",
+    "currency": "Cape Verdean Escudo",
+    "population": 555987,
+    "continent": "Africa",
+    "independenceDay": "1975-07-05"
+  },
+  {
+    "code": "CF",
+    "name": "Central African Republic",
+    "capital": "Bangui",
+    "currency": "Central African CFA Franc",
+    "population": 4829767,
+    "continent": "Africa",
+    "independenceDay": "1960-08-13"
+  },
+  {
+    "code": "TD",
+    "name": "Chad",
+    "capital": "N'Djamena",
+    "currency": "Central African CFA Franc",
+    "population": 16425864,
+    "continent": "Africa",
+    "independenceDay": "1960-08-11"
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "capital": "Santiago",
+    "currency": "Chilean Peso",
+    "population": 19116201,
+    "continent": "South America",
+    "independenceDay": "1818-02-12"
+  },
+  {
+    "code": "CN",
+    "name": "China",
+    "capital": "Beijing",
+    "currency": "Renminbi",
+    "population": 1444216107,
+    "continent": "Asia",
+    "independenceDay": null
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "capital": "Bogotá",
+    "currency": "Colombian Peso",
+    "population": 50882891,
+    "continent": "South America",
+    "independenceDay": "1810-07-20"
+  },
+  {
+    "code": "KM",
+    "name": "Comoros",
+    "capital": "Moroni",
+    "currency": "Comorian Franc",
+    "population": 869601,
+    "continent": "Africa",
+    "independenceDay": "1975-07-06"
+  },
+  {
+    "code": "CG",
+    "name": "Congo",
+    "capital": "Brazzaville",
+    "currency": "Central African CFA Franc",
+    "population": 5518087,
+    "continent": "Africa",
+    "independenceDay": "1960-08-15"
+  },
+  {
+    "code": "CR",
+    "name": "Costa Rica",
+    "capital": "San José",
+    "currency": "Costa Rican Colón",
+    "population": 5094118,
+    "continent": "North America",
+    "independenceDay": "1821-09-15"
+  },
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "capital": "Zagreb",
+    "currency": "Kuna",
+    "population": 4105267,
+    "continent": "Europe",
+    "independenceDay": "1991-06-25"
+  },
+  {
+    "code": "CU",
+    "name": "Cuba",
+    "capital": "Havana",
+    "currency": "Cuban Peso",
+    "population": 11326616,
+    "continent": "North America",
+    "independenceDay": "1902-05-20"
+  },
+  {
+    "code": "CY",
+    "name": "Cyprus",
+    "capital": "Nicosia",
+    "currency": "Euro",
+    "population": 1207359,
+    "continent": "Asia",
+    "independenceDay": "1960-08-16"
+  },
+  {
+    "code": "CZ",
+    "name": "Czech Republic",
+    "capital": "Prague",
+    "currency": "Czech Koruna",
+    "population": 10708981,
+    "continent": "Europe",
+    "independenceDay": "1993-01-01"
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "capital": "Copenhagen",
+    "currency": "Danish Krone",
+    "population": 5831404,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "DJ",
+    "name": "Djibouti",
+    "capital": "Djibouti",
+    "currency": "Djiboutian Franc",
+    "population": 988000,
+    "continent": "Africa",
+    "independenceDay": "1977-06-27"
+  },
+  {
+    "code": "DM",
+    "name": "Dominica",
+    "capital": "Roseau",
+    "currency": "East Caribbean Dollar",
+    "population": 71991,
+    "continent": "North America",
+    "independenceDay": "1978-11-03"
+  },
+  {
+    "code": "DO",
+    "name": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "currency": "Dominican Peso",
+    "population": 10847910,
+    "continent": "North America",
+    "independenceDay": "1844-02-27"
+  },
+  {
+    "code": "EC",
+    "name": "Ecuador",
+    "capital": "Quito",
+    "currency": "United States Dollar",
+    "population": 17643060,
+    "continent": "South America",
+    "independenceDay": "1822-05-24"
+  },
+  {
+    "code": "EG",
+    "name": "Egypt",
+    "capital": "Cairo",
+    "currency": "Egyptian Pound",
+    "population": 102334404,
+    "continent": "Africa",
+    "independenceDay": "1922-02-28"
+  },
+  {
+    "code": "SV",
+    "name": "El Salvador",
+    "capital": "San Salvador",
+    "currency": "United States Dollar",
+    "population": 6486201,
+    "continent": "North America",
+    "independenceDay": "1821-09-15"
+  },
+  {
+    "code": "GQ",
+    "name": "Equatorial Guinea",
+    "capital": "Malabo",
+    "currency": "Central African CFA Franc",
+    "population": 1402985,
+    "continent": "Africa",
+    "independenceDay": "1968-10-12"
+  },
+  {
+    "code": "ER",
+    "name": "Eritrea",
+    "capital": "Asmara",
+    "currency": "Nakfa",
+    "population": 3546421,
+    "continent": "Africa",
+    "independenceDay": "1993-05-24"
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "capital": "Tallinn",
+    "currency": "Euro",
+    "population": 1326535,
+    "continent": "Europe",
+    "independenceDay": "1918-02-24"
+  },
+  {
+    "code": "SZ",
+    "name": "Eswatini",
+    "capital": "Mbabane",
+    "currency": "Lilangeni",
+    "population": 1160164,
+    "continent": "Africa",
+    "independenceDay": "1968-09-06"
+  },
+  {
+    "code": "ET",
+    "name": "Ethiopia",
+    "capital": "Addis Ababa",
+    "currency": "Birr",
+    "population": 114963588,
+    "continent": "Africa",
+    "independenceDay": null
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji",
+    "capital": "Suva",
+    "currency": "Fijian Dollar",
+    "population": 896445,
+    "continent": "Oceania",
+    "independenceDay": "1970-10-10"
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "capital": "Helsinki",
+    "currency": "Euro",
+    "population": 5540720,
+    "continent": "Europe",
+    "independenceDay": "1917-12-06"
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "capital": "Paris",
+    "currency": "Euro",
+    "population": 65273511,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "capital": "Libreville",
+    "currency": "Central African CFA Franc",
+    "population": 2225734,
+    "continent": "Africa",
+    "independenceDay": "1960-08-17"
+  },
+  {
+    "code": "GM",
+    "name": "Gambia",
+    "capital": "Banjul",
+    "currency": "Dalasi",
+    "population": 2416668,
+    "continent": "Africa",
+    "independenceDay": "1965-02-18"
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "capital": "Tbilisi",
+    "currency": "Lari",
+    "population": 3989167,
+    "continent": "Asia",
+    "independenceDay": "1991-04-09"
+  },
+  {
+    "code": "DE",
+    "name": "Germany",
+    "capital": "Berlin",
+    "currency": "Euro",
+    "population": 83783942,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "capital": "Accra",
+    "currency": "Ghanaian Cedi",
+    "population": 31072940,
+    "continent": "Africa",
+    "independenceDay": "1957-03-06"
+  },
+  {
+    "code": "GR",
+    "name": "Greece",
+    "capital": "Athens",
+    "currency": "Euro",
+    "population": 10423054,
+    "continent": "Europe",
+    "independenceDay": "1821-03-25"
+  },
+  {
+    "code": "GD",
+    "name": "Grenada",
+    "capital": "St. George's",
+    "currency": "East Caribbean Dollar",
+    "population": 112519,
+    "continent": "North America",
+    "independenceDay": "1974-02-07"
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "capital": "Guatemala City",
+    "currency": "Quetzal",
+    "population": 17915568,
+    "continent": "North America",
+    "independenceDay": "1821-09-15"
+  },
+  {
+    "code": "GN",
+    "name": "Guinea",
+    "capital": "Conakry",
+    "currency": "Guinean Franc",
+    "population": 13132795,
+    "continent": "Africa",
+    "independenceDay": "1958-10-02"
+  },
+  {
+    "code": "GW",
+    "name": "Guinea-Bissau",
+    "capital": "Bissau",
+    "currency": "West African CFA Franc",
+    "population": 1968001,
+    "continent": "Africa",
+    "independenceDay": "1973-09-24"
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "capital": "Georgetown",
+    "currency": "Guyanese Dollar",
+    "population": 786552,
+    "continent": "South America",
+    "independenceDay": "1966-05-26"
+  },
+  {
+    "code": "HT",
+    "name": "Haiti",
+    "capital": "Port-au-Prince",
+    "currency": "Gourde",
+    "population": 11402528,
+    "continent": "North America",
+    "independenceDay": "1804-01-01"
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "capital": "Tegucigalpa",
+    "currency": "Lempira",
+    "population": 9904608,
+    "continent": "North America",
+    "independenceDay": "1821-09-15"
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "capital": "Budapest",
+    "currency": "Forint",
+    "population": 9660351,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "IS",
+    "name": "Iceland",
+    "capital": "Reykjavik",
+    "currency": "Icelandic Króna",
+    "population": 343599,
+    "continent": "Europe",
+    "independenceDay": "1944-06-17"
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "capital": "New Delhi",
+    "currency": "Indian Rupee",
+    "population": 1380004385,
+    "continent": "Asia",
+    "independenceDay": "1947-08-15"
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "capital": "Jakarta",
+    "currency": "Rupiah",
+    "population": 273523621,
+    "continent": "Asia",
+    "independenceDay": "1945-08-17"
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "capital": "Tehran",
+    "currency": "Rial",
+    "population": 83992953,
+    "continent": "Asia",
+    "independenceDay": null
+  },
+  {
+    "code": "IQ",
+    "name": "Iraq",
+    "capital": "Baghdad",
+    "currency": "Iraqi Dinar",
+    "population": 40222503,
+    "continent": "Asia",
+    "independenceDay": "1932-10-03"
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "capital": "Dublin",
+    "currency": "Euro",
+    "population": 4937786,
+    "continent": "Europe",
+    "independenceDay": "1922-12-06"
+  },
+  {
+    "code": "IL",
+    "name": "Israel",
+    "capital": "Jerusalem",
+    "currency": "Israeli New Shekel",
+    "population": 9216900,
+    "continent": "Asia",
+    "independenceDay": "1948-05-14"
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "capital": "Rome",
+    "currency": "Euro",
+    "population": 60244639,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "JM",
+    "name": "Jamaica",
+    "capital": "Kingston",
+    "currency": "Jamaican Dollar",
+    "population": 2961161,
+    "continent": "North America",
+    "independenceDay": "1962-08-06"
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "capital": "Tokyo",
+    "currency": "Yen",
+    "population": 125960000,
+    "continent": "Asia",
+    "independenceDay": null
+  },
+  {
+    "code": "JO",
+    "name": "Jordan",
+    "capital": "Amman",
+    "currency": "Jordanian Dinar",
+    "population": 10203140,
+    "continent": "Asia",
+    "independenceDay": "1946-05-25"
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "capital": "Nur-Sultan",
+    "currency": "Tenge",
+    "population": 18776707,
+    "continent": "Asia",
+    "independenceDay": "1991-12-16"
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "capital": "Nairobi",
+    "currency": "Kenyan Shilling",
+    "population": 53771300,
+    "continent": "Africa",
+    "independenceDay": "1963-12-12"
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "capital": "Tarawa",
+    "currency": "Australian Dollar",
+    "population": 119446,
+    "continent": "Oceania",
+    "independenceDay": "1979-07-12"
+  },
+  {
+    "code": "KP",
+    "name": "North Korea",
+    "capital": "Pyongyang",
+    "currency": "North Korean Won",
+    "population": 25778816,
+    "continent": "Asia",
+    "independenceDay": "1948-09-09"
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "capital": "Seoul",
+    "currency": "South Korean Won",
+    "population": 51780579,
+    "continent": "Asia",
+    "independenceDay": "1948-08-15"
+  },
+  {
+    "code": "KW",
+    "name": "Kuwait",
+    "capital": "Kuwait City",
+    "currency": "Kuwaiti Dinar",
+    "population": 4270563,
+    "continent": "Asia",
+    "independenceDay": "1961-06-19"
+  },
+  {
+    "code": "KG",
+    "name": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "currency": "Som",
+    "population": 6524195,
+    "continent": "Asia",
+    "independenceDay": "1991-08-31"
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "capital": "Vientiane",
+    "currency": "Kip",
+    "population": 7275556,
+    "continent": "Asia",
+    "independenceDay": "1953-10-22"
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "capital": "Riga",
+    "currency": "Euro",
+    "population": 1901548,
+    "continent": "Europe",
+    "independenceDay": "1991-08-21"
+  },
+  {
+    "code": "LB",
+    "name": "Lebanon",
+    "capital": "Beirut",
+    "currency": "Lebanese Pound",
+    "population": 6825442,
+    "continent": "Asia",
+    "independenceDay": "1943-11-22"
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "capital": "Maseru",
+    "currency": "Loti",
+    "population": 2142249,
+    "continent": "Africa",
+    "independenceDay": "1966-10-04"
+  },
+  {
+    "code": "LR",
+    "name": "Liberia",
+    "capital": "Monrovia",
+    "currency": "Liberian Dollar",
+    "population": 5057681,
+    "continent": "Africa",
+    "independenceDay": "1847-07-26"
+  },
+  {
+    "code": "LY",
+    "name": "Libya",
+    "capital": "Tripoli",
+    "currency": "Libyan Dinar",
+    "population": 6871292,
+    "continent": "Africa",
+    "independenceDay": "1951-12-24"
+  },
+  {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "capital": "Vaduz",
+    "currency": "Swiss Franc",
+    "population": 38128,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "LT",
+    "name": "Lithuania",
+    "capital": "Vilnius",
+    "currency": "Euro",
+    "population": 2722289,
+    "continent": "Europe",
+    "independenceDay": "1990-03-11"
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "capital": "Luxembourg",
+    "currency": "Euro",
+    "population": 634814,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "MG",
+    "name": "Madagascar",
+    "capital": "Antananarivo",
+    "currency": "Malagasy Ariary",
+    "population": 27691018,
+    "continent": "Africa",
+    "independenceDay": "1960-06-26"
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "capital": "Lilongwe",
+    "currency": "Malawian Kwacha",
+    "population": 19129952,
+    "continent": "Africa",
+    "independenceDay": "1964-07-06"
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "currency": "Malaysian Ringgit",
+    "population": 32365998,
+    "continent": "Asia",
+    "independenceDay": "1957-08-31"
+  },
+  {
+    "code": "MV",
+    "name": "Maldives",
+    "capital": "Malé",
+    "currency": "Maldivian Rufiyaa",
+    "population": 540542,
+    "continent": "Asia",
+    "independenceDay": "1965-07-26"
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "capital": "Bamako",
+    "currency": "West African CFA Franc",
+    "population": 20250833,
+    "continent": "Africa",
+    "independenceDay": "1960-09-22"
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "capital": "Valletta",
+    "currency": "Euro",
+    "population": 514564,
+    "continent": "Europe",
+    "independenceDay": "1964-09-21"
+  },
+  {
+    "code": "MH",
+    "name": "Marshall Islands",
+    "capital": "Majuro",
+    "currency": "United States Dollar",
+    "population": 59190,
+    "continent": "Oceania",
+    "independenceDay": "1986-10-21"
+  },
+  {
+    "code": "MR",
+    "name": "Mauritania",
+    "capital": "Nouakchott",
+    "currency": "Ouguiya",
+    "population": 4649658,
+    "continent": "Africa",
+    "independenceDay": "1960-11-28"
+  },
+  {
+    "code": "MU",
+    "name": "Mauritius",
+    "capital": "Port Louis",
+    "currency": "Mauritian rupee",
+    "population": 1265303,
+    "continent": "Africa",
+    "independenceDay": "1968-03-12"
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "capital": "Mexico City",
+    "currency": "Mexican peso",
+    "population": 128932753,
+    "continent": "North America",
+    "independenceDay": "1810-09-16"
+  },
+  {
+    "code": "FM",
+    "name": "Micronesia",
+    "capital": "Palikir",
+    "currency": "United States dollar",
+    "population": 115021,
+    "continent": "Oceania",
+    "independenceDay": "1986-11-03"
+  },
+  {
+    "code": "MD",
+    "name": "Moldova",
+    "capital": "Chișinău",
+    "currency": "Moldovan leu",
+    "population": 2657637,
+    "continent": "Europe",
+    "independenceDay": "1991-08-27"
+  },
+  {
+    "code": "MC",
+    "name": "Monaco",
+    "capital": "Monaco",
+    "currency": "Euro",
+    "population": 39242,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "MN",
+    "name": "Mongolia",
+    "capital": "Ulaanbaatar",
+    "currency": "Mongolian tögrög",
+    "population": 3278290,
+    "continent": "Asia",
+    "independenceDay": "1921-07-11"
+  },
+  {
+    "code": "ME",
+    "name": "Montenegro",
+    "capital": "Podgorica",
+    "currency": "Euro",
+    "population": 622359,
+    "continent": "Europe",
+    "independenceDay": "2006-06-03"
+  },
+  {
+    "code": "MA",
+    "name": "Morocco",
+    "capital": "Rabat",
+    "currency": "Moroccan dirham",
+    "population": 36910560,
+    "continent": "Africa",
+    "independenceDay": "1956-03-02"
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambique",
+    "capital": "Maputo",
+    "currency": "Mozambican metical",
+    "population": 31255435,
+    "continent": "Africa",
+    "independenceDay": "1975-06-25"
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar",
+    "capital": "Naypyidaw",
+    "currency": "Burmese kyat",
+    "population": 54409800,
+    "continent": "Asia",
+    "independenceDay": "1948-01-04"
+  },
+  {
+    "code": "NA",
+    "name": "Namibia",
+    "capital": "Windhoek",
+    "currency": "Namibian dollar",
+    "population": 2540905,
+    "continent": "Africa",
+    "independenceDay": "1990-03-21"
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "capital": "Yaren",
+    "currency": "Australian dollar",
+    "population": 10834,
+    "continent": "Oceania",
+    "independenceDay": "1968-01-31"
+  },
+  {
+    "code": "NP",
+    "name": "Nepal",
+    "capital": "Kathmandu",
+    "currency": "Nepalese rupee",
+    "population": 29136808,
+    "continent": "Asia",
+    "independenceDay": null
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "capital": "Amsterdam",
+    "currency": "Euro",
+    "population": 17441139,
+    "continent": "Europe",
+    "independenceDay": "1581-07-26"
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "capital": "Wellington",
+    "currency": "New Zealand dollar",
+    "population": 5084300,
+    "continent": "Oceania",
+    "independenceDay": null
+  },
+  {
+    "code": "NI",
+    "name": "Nicaragua",
+    "capital": "Managua",
+    "currency": "Nicaraguan córdoba",
+    "population": 6624554,
+    "continent": "North America",
+    "independenceDay": "1821-09-15"
+  },
+  {
+    "code": "NE",
+    "name": "Niger",
+    "capital": "Niamey",
+    "currency": "West African CFA franc",
+    "population": 24206644,
+    "continent": "Africa",
+    "independenceDay": "1960-08-03"
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "capital": "Abuja",
+    "currency": "Nigerian naira",
+    "population": 206139589,
+    "continent": "Africa",
+    "independenceDay": "1960-10-01"
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "capital": "Oslo",
+    "currency": "Norwegian krone",
+    "population": 5421241,
+    "continent": "Europe",
+    "independenceDay": "1905-06-07"
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "capital": "Muscat",
+    "currency": "Omani rial",
+    "population": 5106626,
+    "continent": "Asia",
+    "independenceDay": null
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "capital": "Islamabad",
+    "currency": "Pakistani rupee",
+    "population": 231402117,
+    "continent": "Asia",
+    "independenceDay": "1947-08-14"
+  },
+  {
+    "code": "PW",
+    "name": "Palau",
+    "capital": "Ngerulmud",
+    "currency": "United States dollar",
+    "population": 18008,
+    "continent": "Oceania",
+    "independenceDay": "1994-10-01"
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "capital": "Panama City",
+    "currency": "Panamanian balboa",
+    "population": 4314768,
+    "continent": "North America",
+    "independenceDay": "1903-11-03"
+  },
+  {
+    "code": "PG",
+    "name": "Papua New Guinea",
+    "capital": "Port Moresby",
+    "currency": "Papua New Guinean kina",
+    "population": 8947027,
+    "continent": "Oceania",
+    "independenceDay": "1975-09-16"
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "capital": "Asunción",
+    "currency": "Paraguayan guaraní",
+    "population": 7132530,
+    "continent": "South America",
+    "independenceDay": "1811-05-14"
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "capital": "Lima",
+    "currency": "Peruvian sol",
+    "population": 33359416,
+    "continent": "South America",
+    "independenceDay": "1821-07-28"
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "capital": "Manila",
+    "currency": "Philippine peso",
+    "population": 113706000,
+    "continent": "Asia",
+    "independenceDay": "1946-07-04"
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "capital": "Warsaw",
+    "currency": "Polish złoty",
+    "population": 38386000,
+    "continent": "Europe",
+    "independenceDay": "1918-11-11"
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "capital": "Lisbon",
+    "currency": "Euro",
+    "population": 10305564,
+    "continent": "Europe",
+    "independenceDay": "1143-10-05"
+  },
+  {
+    "code": "QA",
+    "name": "Qatar",
+    "capital": "Doha",
+    "currency": "Qatari riyal",
+    "population": 2930527,
+    "continent": "Asia",
+    "independenceDay": "1971-09-03"
+  },
+  {
+    "code": "RO",
+    "name": "Romania",
+    "capital": "Bucharest",
+    "currency": "Romanian leu",
+    "population": 19127177,
+    "continent": "Europe",
+    "independenceDay": "1877-05-09"
+  },
+  {
+    "code": "RU",
+    "name": "Russia",
+    "capital": "Moscow",
+    "currency": "Russian ruble",
+    "population": 145912025,
+    "continent": "Europe",
+    "independenceDay": "1991-12-26"
+  },
+  {
+    "code": "RW",
+    "name": "Rwanda",
+    "capital": "Kigali",
+    "currency": "Rwandan franc",
+    "population": 12952218,
+    "continent": "Africa",
+    "independenceDay": "1962-07-01"
+  },
+  {
+    "code": "KN",
+    "name": "Saint Kitts and Nevis",
+    "capital": "Basseterre",
+    "currency": "East Caribbean dollar",
+    "population": 53192,
+    "continent": "North America",
+    "independenceDay": "1983-09-19"
+  },
+  {
+    "code": "LC",
+    "name": "Saint Lucia",
+    "capital": "Castries",
+    "currency": "East Caribbean dollar",
+    "population": 184400,
+    "continent": "North America",
+    "independenceDay": "1979-02-22"
+  },
+  {
+    "code": "VC",
+    "name": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "currency": "East Caribbean dollar",
+    "population": 110947,
+    "continent": "North America",
+    "independenceDay": "1979-10-27"
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "capital": "Apia",
+    "currency": "Samoan tālā",
+    "population": 202506,
+    "continent": "Oceania",
+    "independenceDay": "1962-01-01"
+  },
+  {
+    "code": "SM",
+    "name": "San Marino",
+    "capital": "San Marino",
+    "currency": "Euro",
+    "population": 33931,
+    "continent": "Europe",
+    "independenceDay": "0301-09-03"
+  },
+  {
+    "code": "ST",
+    "name": "Sao Tome and Principe",
+    "capital": "São Tomé",
+    "currency": "São Tomé and Príncipe dobra",
+    "population": 219159,
+    "continent": "Africa",
+    "independenceDay": "1975-07-12"
+  },
+  {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "capital": "Riyadh",
+    "currency": "Saudi riyal",
+    "population": 35340680,
+    "continent": "Asia",
+    "independenceDay": "1932-09-23"
+  },
+  {
+    "code": "SN",
+    "name": "Senegal",
+    "capital": "Dakar",
+    "currency": "West African CFA franc",
+    "population": 16743927,
+    "continent": "Africa",
+    "independenceDay": "1960-04-04"
+  },
+  {
+    "code": "RS",
+    "name": "Serbia",
+    "capital": "Belgrade",
+    "currency": "Serbian dinar",
+    "population": 6963764,
+    "continent": "Europe",
+    "independenceDay": "2006-06-05"
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "capital": "Victoria",
+    "currency": "Seychellois rupee",
+    "population": 98347,
+    "continent": "Africa",
+    "independenceDay": "1976-06-29"
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "capital": "Freetown",
+    "currency": "Sierra Leonean leone",
+    "population": 7976983,
+    "continent": "Africa",
+    "independenceDay": "1961-04-27"
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "capital": "Singapore",
+    "currency": "Singapore dollar",
+    "population": 5703569,
+    "continent": "Asia",
+    "independenceDay": "1965-08-09"
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia",
+    "capital": "Bratislava",
+    "currency": "Euro",
+    "population": 5456362,
+    "continent": "Europe",
+    "independenceDay": "1993-01-01"
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "capital": "Ljubljana",
+    "currency": "Euro",
+    "population": 2100126,
+    "continent": "Europe",
+    "independenceDay": "1991-06-25"
+  },
+  {
+    "code": "SB",
+    "name": "Solomon Islands",
+    "capital": "Honiara",
+    "currency": "Solomon Islands dollar",
+    "population": 686878,
+    "continent": "Oceania",
+    "independenceDay": "1978-07-07"
+  },
+  {
+    "code": "SO",
+    "name": "Somalia",
+    "capital": "Mogadishu",
+    "currency": "Somali shilling",
+    "population": 15893222,
+    "continent": "Africa",
+    "independenceDay": "1960-07-01"
+  },
+  {
+    "code": "ZA",
+    "name": "South Africa",
+    "capital": "Pretoria (administrative), Bloemfontein (judicial), Cape Town (legislative)",
+    "currency": "South African rand",
+    "population": 59308690,
+    "continent": "Africa",
+    "independenceDay": "1910-05-31"
+  },
+  {
+    "code": "SS",
+    "name": "South Sudan",
+    "capital": "Juba",
+    "currency": "South Sudanese pound",
+    "population": 11193725,
+    "continent": "Africa",
+    "independenceDay": "2011-07-09"
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "capital": "Madrid",
+    "currency": "Euro",
+    "population": 47351567,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "capital": "Sri Jayawardenepura Kotte",
+    "currency": "Sri Lankan rupee",
+    "population": 21919000,
+    "continent": "Asia",
+    "independenceDay": "1948-02-04"
+  },
+  {
+    "code": "SD",
+    "name": "Sudan",
+    "capital": "Khartoum",
+    "currency": "Sudanese pound",
+    "population": 43849260,
+    "continent": "Africa",
+    "independenceDay": "1956-01-01"
+  },
+  {
+    "code": "SR",
+    "name": "Suriname",
+    "capital": "Paramaribo",
+    "currency": "Surinamese dollar",
+    "population": 586634,
+    "continent": "South America",
+    "independenceDay": "1975-11-25"
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "capital": "Stockholm",
+    "currency": "Swedish krona",
+    "population": 10353442,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "capital": "Bern",
+    "currency": "Swiss franc",
+    "population": 8632703,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "SY",
+    "name": "Syria",
+    "capital": "Damascus",
+    "currency": "Syrian pound",
+    "population": 17500657,
+    "continent": "Asia",
+    "independenceDay": "1946-04-17"
+  },
+  {
+    "code": "TJ",
+    "name": "Tajikistan",
+    "capital": "Dushanbe",
+    "currency": "Somoni",
+    "population": 9537645,
+    "continent": "Asia",
+    "independenceDay": "1991-09-09"
+  },
+  {
+    "code": "TZ",
+    "name": "Tanzania",
+    "capital": "Dodoma",
+    "currency": "Tanzanian shilling",
+    "population": 59734218,
+    "continent": "Africa",
+    "independenceDay": "1961-12-09"
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "capital": "Bangkok",
+    "currency": "Baht",
+    "population": 69799978,
+    "continent": "Asia",
+    "independenceDay": null
+  },
+  {
+    "code": "TL",
+    "name": "Timor-Leste",
+    "capital": "Dili",
+    "currency": "United States dollar",
+    "population": 1387149,
+    "continent": "Asia",
+    "independenceDay": "2002-05-20"
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "capital": "Lomé",
+    "currency": "West African CFA franc",
+    "population": 8278724,
+    "continent": "Africa",
+    "independenceDay": "1960-04-27"
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "capital": "Nukuʻalofa",
+    "currency": "Tongan paʻanga",
+    "population": 105697,
+    "continent": "Oceania",
+    "independenceDay": "1970-06-04"
+  },
+  {
+    "code": "TT",
+    "name": "Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "currency": "Trinidad and Tobago dollar",
+    "population": 1399491,
+    "continent": "North America",
+    "independenceDay": "1962-08-31"
+  },
+  {
+    "code": "TN",
+    "name": "Tunisia",
+    "capital": "Tunis",
+    "currency": "Tunisian dinar",
+    "population": 11818618,
+    "continent": "Africa",
+    "independenceDay": "1956-03-20"
+  },
+  {
+    "code": "TR",
+    "name": "Turkey",
+    "capital": "Ankara",
+    "currency": "Turkish lira",
+    "population": 84339067,
+    "continent": "Asia",
+    "independenceDay": "1923-10-29"
+  },
+  {
+    "code": "TM",
+    "name": "Turkmenistan",
+    "capital": "Ashgabat",
+    "currency": "Turkmenistan manat",
+    "population": 6031187,
+    "continent": "Asia",
+    "independenceDay": "1991-10-27"
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "capital": "Funafuti",
+    "currency": "Australian dollar",
+    "population": 11792,
+    "continent": "Oceania",
+    "independenceDay": "1978-10-01"
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "capital": "Kampala",
+    "currency": "Ugandan shilling",
+    "population": 45741000,
+    "continent": "Africa",
+    "independenceDay": "1962-10-09"
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "capital": "Kyiv",
+    "currency": "Ukrainian hryvnia",
+    "population": 41732779,
+    "continent": "Europe",
+    "independenceDay": "1991-08-24"
+  },
+  {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "currency": "United Arab Emirates dirham",
+    "population": 9890400,
+    "continent": "Asia",
+    "independenceDay": "1971-12-02"
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom",
+    "capital": "London",
+    "currency": "Pound sterling",
+    "population": 67215293,
+    "continent": "Europe",
+    "independenceDay": null
+  },
+  {
+    "code": "US",
+    "name": "United States",
+    "capital": "Washington, D.C.",
+    "currency": "United States dollar",
+    "population": 331002651,
+    "continent": "North America",
+    "independenceDay": "1776-07-04"
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "capital": "Montevideo",
+    "currency": "Uruguayan peso",
+    "population": 3473727,
+    "continent": "South America",
+    "independenceDay": "1825-08-25"
+  },
+  {
+    "code": "UZ",
+    "name": "Uzbekistan",
+    "capital": "Tashkent",
+    "currency": "Uzbekistani soʻm",
+    "population": 34232050,
+    "continent": "Asia",
+    "independenceDay": "1991-08-31"
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "capital": "Port Vila",
+    "currency": "Vanuatu vatu",
+    "population": 307150,
+    "continent": "Oceania",
+    "independenceDay": "1980-07-30"
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "capital": "Caracas",
+    "currency": "Venezuelan bolívar",
+    "population": 28435943,
+    "continent": "South America",
+    "independenceDay": "1811-07-05"
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "capital": "Hanoi",
+    "currency": "Vietnamese đồng",
+    "population": 97338583,
+    "continent": "Asia",
+    "independenceDay": "1945-09-02"
+  },
+  {
+    "code": "YE",
+    "name": "Yemen",
+    "capital": "Sana'a",
+    "currency": "Yemeni rial",
+    "population": 29825968,
+    "continent": "Asia",
+    "independenceDay": "1990-05-22"
+  },
+  {
+    "code": "ZM",
+    "name": "Zambia",
+    "capital": "Lusaka",
+    "currency": "Zambian kwacha",
+    "population": 18383955,
+    "continent": "Africa",
+    "independenceDay": "1964-10-24"
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabwe",
+    "capital": "Harare",
+    "currency": "Zimbabwean dollar",
+    "population": 14862924,
+    "continent": "Africa",
+    "independenceDay": "1980-04-18"
+  }
+]
